@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "CoDoc Architecture Baseline 1.2",
   "date": "2026-11-27",
-  "state": "integration-candidate",
+  "state": "frozen",
   "productionDeploy": "not-performed",
   "runtimeAcceptance": "partial",
   "repositories": {
@@ -14,25 +14,40 @@
       "candidateSha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
       "candidateBranch": "codex/architecture-checkpoint-editor",
       "tag": "architecture-baseline-1.2",
-      "tagStatus": "pending",
+      "tagStatus": "canonical",
       "qualityHandoffSha": "8910164e9411c173931914f5efab39961a04590e",
       "localDefaultBefore": "59d09e46963639a53dcd286a5d91540ef74c4c15",
       "observedDefaultSha": "bb76be2fbb65bbfcba101cb7d1a3a7594dca5bba",
-      "integrationStatus": "candidate-published"
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/ticket-editor/pull/1",
+      "mergedSha": "b8adac4d5b761a57b48b83cebd25cd552bd38511",
+      "mergedGithubQuality": {
+        "status": "passed",
+        "sha": "b8adac4d5b761a57b48b83cebd25cd552bd38511",
+        "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/46419201513"
+      }
     },
     "ticket-pdf": {
       "remote": "https://github.com/octopus-domino/ticket-pdf",
       "defaultBranch": "main",
       "baseSha": "e237ae125d89d1434b3d7729c69243be546673e3",
       "phaseSha": "6a88fe8c5511e240b36e17ba5ca06c1bfb6477c4",
-      "candidateSha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223",
+      "candidateSha": "23aed5c6719f1eaa5fe22c5ff196725376040302",
       "candidateBranch": "codex/architecture-checkpoint-pdf",
       "tag": "architecture-baseline-1.2",
-      "tagStatus": "pending",
+      "tagStatus": "canonical",
       "qualityHandoffSha": "c98e7484fffd85da02cd96624b143aaadefebb70",
       "implementationSha": "4c51d70af6b8243017cf192d4561a24d240316c2",
       "observedDefaultSha": "e237ae125d89d1434b3d7729c69243be546673e3",
-      "integrationStatus": "candidate-published"
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/ticket-pdf/pull/1",
+      "mergedSha": "88d972ca3e9ff3e29dcd0f28884044e9dd9f3095",
+      "mergedGithubQuality": {
+        "status": "passed",
+        "sha": "88d972ca3e9ff3e29dcd0f28884044e9dd9f3095",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46417743007"
+      },
+      "validationCodeSha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223"
     },
     "ticket-infra": {
       "remote": "https://github.com/octopus-domino/ticket-infra",
@@ -42,10 +57,13 @@
       "candidateSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e",
       "candidateBranch": "codex/architecture-checkpoint-infra",
       "tag": "architecture-baseline-1.2",
-      "tagStatus": "pending",
+      "tagStatus": "canonical",
       "qualityHandoffSha": "e652074c296be61e90c425afa0a6dcb278c07fbd",
       "observedDefaultSha": "3ade22148b8efb4f535e0f7565c515fdec8d88db",
-      "integrationStatus": "candidate-published"
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/ticket-infra/pull/1",
+      "canonicalRef": "refs/tags/architecture-baseline-1.2",
+      "mergedShaLocator": "The tag resolves to the merge commit containing this manifest."
     },
     "private-jorney": {
       "remote": "https://github.com/octopus-domino/private-jorney",
@@ -55,14 +73,16 @@
       "candidateSha": "39c3825957b9e38df93acc05c87cac7a4c3ccd9a",
       "candidateBranch": "codex/architecture-checkpoint-journey",
       "tag": "architecture-baseline-1.2",
-      "tagStatus": "pending",
+      "tagStatus": "canonical",
       "qualityHandoffSha": "39c3825957b9e38df93acc05c87cac7a4c3ccd9a",
       "observedDefaultSha": "d8ca76a1b3778846d937895775377a03d90dcb87",
-      "integrationStatus": "candidate-published"
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/private-jorney/pull/1",
+      "mergedSha": "1a1435d11b01ca95bdb5c412be7d323f66b2040c"
     }
   },
   "infraImplementationSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e",
-  "infraMetadataLocator": "The head of candidateBranch for Infra contains this manifest. It adds release metadata only. infraImplementationSha identifies the underlying implementation separately. The future canonical tag will identify the metadata head.",
+  "infraMetadataLocator": "The annotated canonical tag resolves to the Infra main merge commit containing this manifest. infraImplementationSha identifies the unchanged implementation. The tree difference is this release manifest.",
   "contracts": {
     "journeyHandoff": {
       "version": 1,
@@ -298,8 +318,8 @@
       },
       "candidateGithubQuality": {
         "status": "passed",
-        "sha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223",
-        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46398181922"
+        "sha": "23aed5c6719f1eaa5fe22c5ff196725376040302",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46416789089"
       },
       "localFaultDrill": {
         "ocr": "documented ARC-025",
@@ -331,6 +351,11 @@
         "passed": 28,
         "failed": 0,
         "skipped": 0
+      },
+      "codeGithubQuality": {
+        "status": "passed",
+        "sha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46398181922"
       }
     },
     "journey": {
@@ -396,18 +421,26 @@
   "phase12ResultsPath": "ticket-pdf/docs/BASELINE-AFTER.md",
   "finalization": {
     "date": "2026-11-30",
-    "status": "release-candidate",
-    "mainBranchesMerged": false,
-    "canonicalTagsPublished": false,
-    "sourceRestore": "Integration candidate branches are the source recovery locator before canonical tags",
-    "tagRestore": "Pending canonical tags",
+    "status": "frozen",
+    "mainBranchesMerged": true,
+    "canonicalTagsPublished": true,
+    "sourceRestore": "Fetch the annotated tag in a clean checkout for each repository and compare the peeled commit with mergedSha or the Infra tag locator.",
+    "tagRestore": "Verify the common tag and its annotation in all four clean checkouts.",
     "productionDeploy": "not-performed",
     "serverDrillsRepeated": false,
     "publishedPullRequests": {
-      "ticket-editor": [],
-      "ticket-pdf": [],
-      "ticket-infra": [],
-      "private-jorney": []
+      "ticket-editor": [
+        "https://github.com/octopus-domino/ticket-editor/pull/1"
+      ],
+      "ticket-pdf": [
+        "https://github.com/octopus-domino/ticket-pdf/pull/1"
+      ],
+      "ticket-infra": [
+        "https://github.com/octopus-domino/ticket-infra/pull/1"
+      ],
+      "private-jorney": [
+        "https://github.com/octopus-domino/private-jorney/pull/1"
+      ]
     },
     "branchProtection": {
       "publicRulesets": "No rules returned for the main branches",
@@ -415,20 +448,24 @@
       "requiredStatusChecks": []
     },
     "deployTriggers": {
-      "ticket-editor": "Push to the current master triggers GitHub Pages. The candidate uses manual workflow_dispatch with build restricted to master.",
+      "ticket-editor": "GitHub Pages uses manual workflow_dispatch restricted to master. Quality runs on push and pull_request.",
       "ticket-pdf": "Only Quality workflow",
       "ticket-infra": "No repository workflow",
       "private-jorney": "No repository workflow"
     },
-    "blockers": [
-      "Authenticated GitHub access is required to create the four pull requests",
-      "External deployment integrations must be verified before merging or tagging"
-    ],
-    "infraPreviousMetadataSha": "fd134ba71bf0649c05c65d4811e6ba7469b7bc5b",
+    "blockers": [],
+    "infraPreviousMetadataSha": "a1ebda4131a7b5671d45bd90d02fc133fab06a21",
     "editorPages": {
       "separateReviewSha": "ec6b47e7e2bccd60dec6607040af36b9169c9c06",
       "observedPagesUrl": "https://octopus-domino.github.io/ticket-editor/",
-      "repositoryPagesSettings": "Unverified through unauthenticated GitHub API"
+      "repositoryPagesSettings": "GitHub Actions source. The github-pages environment permits master only.",
+      "customDomain": null
+    },
+    "scope": "Canonical source checkpoint when the annotated tag is published for all four repositories",
+    "deploymentAudit": {
+      "repositoryWebhooks": "No hooks configured in the four repositories.",
+      "tagEvents": "No publication workflow triggered by tag creation. Editor and Backend Quality run on push.",
+      "productionSite": "codoc.site"
     }
   }
 }
