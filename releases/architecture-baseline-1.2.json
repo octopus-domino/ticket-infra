@@ -25,12 +25,12 @@
       "defaultBranch": "main",
       "baseSha": "e237ae125d89d1434b3d7729c69243be546673e3",
       "phaseSha": "6a88fe8c5511e240b36e17ba5ca06c1bfb6477c4",
-      "candidateSha": "c4e150fc637c0bb03f0267c0bcd1a5d2d0361afb",
+      "candidateSha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223",
       "candidateBranch": "codex/architecture-checkpoint-pdf",
       "tag": "architecture-baseline-1.2",
       "tagStatus": "pending",
       "qualityHandoffSha": "c98e7484fffd85da02cd96624b143aaadefebb70",
-      "implementationSha": "6a88fe8c5511e240b36e17ba5ca06c1bfb6477c4",
+      "implementationSha": "4c51d70af6b8243017cf192d4561a24d240316c2",
       "observedDefaultSha": "e237ae125d89d1434b3d7729c69243be546673e3",
       "integrationStatus": "candidate-published"
     },
@@ -62,7 +62,7 @@
     }
   },
   "infraImplementationSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e",
-  "infraMetadataLocator": "The Infra commit containing this manifest is metadata-only. The annotated tag resolves it after acceptance. The manifest records its implementation parent without a self-reference.",
+  "infraMetadataLocator": "The head of candidateBranch for Infra contains this manifest. It adds release metadata only. infraImplementationSha identifies the underlying implementation separately. The future canonical tag will identify the metadata head.",
   "contracts": {
     "journeyHandoff": {
       "version": 1,
@@ -195,18 +195,44 @@
         "lines": 88.79,
         "branches": 74.12,
         "phase12Lines": 89.54,
-        "phase12Branches": 74.16
+        "phase12Branches": 74.16,
+        "unchangedFiles": {
+          "count": 52,
+          "linesCovered": 4323,
+          "linesTotal": 4818,
+          "branchesCovered": 1274,
+          "branchesTotal": 1727
+        },
+        "thresholdPercent": 70,
+        "sameConfiguration": true,
+        "priorGenerationCasesReplayed": {
+          "passed": 0,
+          "failed": 2,
+          "description": "Dynamic array table rows and field bindings"
+        }
       },
       "emailEnabled": {
         "passed": 2,
         "failed": 1,
         "skipped": 0
       },
-      "defaultE2E": "pending",
-      "travel": "pending",
-      "builtHandoff": "pending",
+      "defaultE2E": {
+        "passed": 132,
+        "failed": 8,
+        "skipped": 14
+      },
+      "travel": {
+        "passed": 10,
+        "failed": 3,
+        "skipped": 0
+      },
+      "builtHandoff": {
+        "desktop": "failed",
+        "mobile": "failed"
+      },
       "githubQuality": {
-        "status": "pending",
+        "status": "failed",
+        "step": "npm run e2e",
         "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/45906193266"
       }
     },
@@ -224,11 +250,36 @@
         "step": "mvn -B verify",
         "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/45905818574"
       },
-      "candidateGithubQuality": "pending",
+      "candidateGithubQuality": {
+        "status": "passed",
+        "sha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46398181922"
+      },
       "localFaultDrill": {
         "ocr": "documented ARC-025",
         "smtp": "repeat did not see the synthetic connection",
         "remaining": "pending"
+      },
+      "mavenVerifyJdk17Baseline": {
+        "command": "mvn -o -B verify",
+        "passed": 362,
+        "failed": 0,
+        "skipped": 6,
+        "environment": "Windows with Temurin 17.0.21.1"
+      },
+      "originalFailureReplay": {
+        "status": "failed",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46396624206",
+        "failure": "EmbeddedImagePdfTest: native PDF did not paint scaled draw.io label runs"
+      },
+      "diagnosticFixCheck": {
+        "status": "passed",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46397444377"
+      },
+      "implementationGithubQuality": {
+        "status": "passed",
+        "sha": "4c51d70af6b8243017cf192d4561a24d240316c2",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46397831300"
       }
     },
     "journey": {
@@ -244,7 +295,10 @@
         "failed": 0,
         "skipped": 0
       },
-      "e2e": "pending",
+      "e2e": {
+        "passed": 120,
+        "failed": 4
+      },
       "githubQuality": "no repository workflow"
     },
     "infra": {
@@ -259,7 +313,10 @@
         "skipped": 0,
         "failure": "Windows subprocess timeout"
       },
-      "mainUnittestRepeat": "pending",
+      "mainUnittestRepeat": {
+        "passed": 22,
+        "failed": 0
+      },
       "composeConfig": {
         "passed": 8,
         "failed": 0
@@ -273,5 +330,38 @@
     }
   },
   "reportPath": "ticket-pdf/docs/ARCHITECTURE-BASELINE-1.2.md",
-  "phase12ResultsPath": "ticket-pdf/docs/BASELINE-AFTER.md"
+  "phase12ResultsPath": "ticket-pdf/docs/BASELINE-AFTER.md",
+  "finalization": {
+    "date": "2026-11-30",
+    "status": "release-candidate",
+    "mainBranchesMerged": false,
+    "canonicalTagsPublished": false,
+    "sourceRestore": "Verified by cloning each published candidate branch and checking exact commits in a clean directory",
+    "tagRestore": "Pending canonical tags",
+    "productionDeploy": "not-performed",
+    "serverDrillsRepeated": false,
+    "publishedPullRequests": {
+      "ticket-editor": [],
+      "ticket-pdf": [],
+      "ticket-infra": [],
+      "private-jorney": []
+    },
+    "branchProtection": {
+      "publicRulesets": "No rules returned for the main branches",
+      "classicProtected": false,
+      "requiredStatusChecks": []
+    },
+    "deployTriggers": {
+      "ticket-editor": "Push to master triggers GitHub Pages",
+      "ticket-pdf": "Only Quality workflow",
+      "ticket-infra": "No repository workflow",
+      "private-jorney": "No repository workflow"
+    },
+    "blockers": [
+      "Editor Quality failed on npm run e2e",
+      "Two previously passing generation scenarios fail on the integrated Editor",
+      "Editor master has an active GitHub Pages deployment trigger"
+    ],
+    "infraPreviousMetadataSha": "6b708535805e563e7c315af24b5ac2ddaf3f1dc9"
+  }
 }
