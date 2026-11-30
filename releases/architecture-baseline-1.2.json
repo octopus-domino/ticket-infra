@@ -11,7 +11,7 @@
       "defaultBranch": "master",
       "baseSha": "bb76be2fbb65bbfcba101cb7d1a3a7594dca5bba",
       "phaseSha": "58f576f5637be100ee2762ec76110d6a9200d70d",
-      "candidateSha": "3326d67ec43ed8e598e1a6895185c08a95faa328",
+      "candidateSha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
       "candidateBranch": "codex/architecture-checkpoint-editor",
       "tag": "architecture-baseline-1.2",
       "tagStatus": "pending",
@@ -181,18 +181,18 @@
   ],
   "regression": {
     "editor": {
-      "codeSha": "3326d67ec43ed8e598e1a6895185c08a95faa328",
+      "codeSha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
       "typecheck": "passed",
       "strictLint": "passed",
       "architecture": "passed",
       "productionBuild": "passed",
       "unit": {
-        "passed": 428,
+        "passed": 432,
         "failed": 0,
         "skipped": 0
       },
       "coverage": {
-        "lines": 88.79,
+        "lines": 89.87,
         "branches": 74.12,
         "phase12Lines": 89.54,
         "phase12Branches": 74.16,
@@ -206,34 +206,80 @@
         "thresholdPercent": 70,
         "sameConfiguration": true,
         "priorGenerationCasesReplayed": {
-          "passed": 0,
-          "failed": 2,
+          "passed": 2,
+          "failed": 0,
           "description": "Dynamic array table rows and field bindings"
+        },
+        "unchangedFilesComparison": "Phase 1.2 versus the original integration candidate",
+        "originalCandidate": {
+          "lines": 88.79,
+          "branches": 74.12
         }
       },
       "emailEnabled": {
-        "passed": 2,
-        "failed": 1,
+        "passed": 3,
+        "failed": 0,
         "skipped": 0
       },
       "defaultE2E": {
-        "passed": 132,
-        "failed": 8,
+        "passed": 140,
+        "failed": 0,
         "skipped": 14
       },
       "travel": {
-        "passed": 10,
-        "failed": 3,
-        "skipped": 0
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0,
+        "profiles": {
+          "v1": {
+            "passed": 3,
+            "failed": 0,
+            "skipped": 0
+          },
+          "v2": {
+            "passed": 13,
+            "failed": 0,
+            "skipped": 0
+          }
+        }
       },
       "builtHandoff": {
-        "desktop": "failed",
-        "mobile": "failed"
+        "desktop": "passed",
+        "mobile": "passed"
       },
       "githubQuality": {
+        "status": "passed",
+        "sha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
+        "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/46412450662"
+      },
+      "priorGithubQuality": {
         "status": "failed",
         "step": "npm run e2e",
         "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/45906193266"
+      },
+      "phase12c": {
+        "originalCandidateSha": "3326d67ec43ed8e598e1a6895185c08a95faa328",
+        "regressionReplay": {
+          "master": {
+            "passed": 0,
+            "failed": 2
+          },
+          "phase12": {
+            "passed": 2,
+            "failed": 0
+          },
+          "originalCandidate": {
+            "passed": 0,
+            "failed": 2
+          },
+          "finalCandidate": {
+            "passed": 2,
+            "failed": 0
+          }
+        },
+        "savedDocumentRoundTrip": "passed",
+        "localProfileTestsApplicationSha": "039b2e97cde223aa5cd665b7ae00b038954cf765",
+        "finalDelta": "GitHub Pages workflow only"
       }
     },
     "backend": {
@@ -280,6 +326,11 @@
         "status": "passed",
         "sha": "4c51d70af6b8243017cf192d4561a24d240316c2",
         "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46397831300"
+      },
+      "phase12cGenerationAndPdfContracts": {
+        "passed": 28,
+        "failed": 0,
+        "skipped": 0
       }
     },
     "journey": {
@@ -296,10 +347,15 @@
         "skipped": 0
       },
       "e2e": {
+        "passed": 124,
+        "failed": 0,
+        "skipped": 0
+      },
+      "githubQuality": "no repository workflow",
+      "e2eBeforePhase12c": {
         "passed": 120,
         "failed": 4
-      },
-      "githubQuality": "no repository workflow"
+      }
     },
     "infra": {
       "scriptsUnittest": {
@@ -326,7 +382,14 @@
         "standalone": "passed",
         "invalidBudget": "rejected"
       },
-      "githubQuality": "no repository workflow"
+      "githubQuality": "no repository workflow",
+      "phase12cRepeat": {
+        "sourceSha": "fd134ba71bf0649c05c65d4811e6ba7469b7bc5b",
+        "scriptsUnittestPassed": 19,
+        "mainUnittestPassed": 22,
+        "composeProfilesPassed": 8,
+        "failed": 0
+      }
     }
   },
   "reportPath": "ticket-pdf/docs/ARCHITECTURE-BASELINE-1.2.md",
@@ -336,7 +399,7 @@
     "status": "release-candidate",
     "mainBranchesMerged": false,
     "canonicalTagsPublished": false,
-    "sourceRestore": "Verified by cloning each published candidate branch and checking exact commits in a clean directory",
+    "sourceRestore": "Integration candidate branches are the source recovery locator before canonical tags",
     "tagRestore": "Pending canonical tags",
     "productionDeploy": "not-performed",
     "serverDrillsRepeated": false,
@@ -352,16 +415,20 @@
       "requiredStatusChecks": []
     },
     "deployTriggers": {
-      "ticket-editor": "Push to master triggers GitHub Pages",
+      "ticket-editor": "Push to the current master triggers GitHub Pages. The candidate uses manual workflow_dispatch with build restricted to master.",
       "ticket-pdf": "Only Quality workflow",
       "ticket-infra": "No repository workflow",
       "private-jorney": "No repository workflow"
     },
     "blockers": [
-      "Editor Quality failed on npm run e2e",
-      "Two previously passing generation scenarios fail on the integrated Editor",
-      "Editor master has an active GitHub Pages deployment trigger"
+      "Authenticated GitHub access is required to create the four pull requests",
+      "External deployment integrations must be verified before merging or tagging"
     ],
-    "infraPreviousMetadataSha": "6b708535805e563e7c315af24b5ac2ddaf3f1dc9"
+    "infraPreviousMetadataSha": "fd134ba71bf0649c05c65d4811e6ba7469b7bc5b",
+    "editorPages": {
+      "separateReviewSha": "ec6b47e7e2bccd60dec6607040af36b9169c9c06",
+      "observedPagesUrl": "https://octopus-domino.github.io/ticket-editor/",
+      "repositoryPagesSettings": "Unverified through unauthenticated GitHub API"
+    }
   }
 }
