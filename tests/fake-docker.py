@@ -82,6 +82,9 @@ def compose():
             state['backed_up'] = True
             done('TEST DATABASE DUMP')
         if 'psql' in ' '.join(args):
+            sql = sys.stdin.buffer.read()
+            if b'SET LOCAL search_path TO routing, public;' in sql:
+                state['routing_sql_received'] = True
             state['sql_started'] = True
             if os.environ.get('FAKE_FAIL_SQL'):
                 done(code=31)
@@ -185,6 +188,8 @@ if args[0] == 'run':
                 (backup/('data.tgz' if '/backup/data.tgz' in ' '.join(args) else 'h2-data.tar.gz')).write_text('test-backup')
     done('new-app')
 if args[0] == 'exec':
+    if any('/actuator/health/readiness' in arg for arg in args):
+        done('{"status":"UP"}200')
     if 'tesseract' in args:
         done('List of available languages:\neng\nrus')
     done('200')

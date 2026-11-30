@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "name": "CoDoc Architecture Baseline 1.2",
+  "date": "2026-11-27",
+  "state": "frozen",
+  "productionDeploy": "not-performed",
+  "runtimeAcceptance": "partial",
+  "repositories": {
+    "ticket-editor": {
+      "remote": "https://github.com/octopus-domino/ticket-editor",
+      "defaultBranch": "master",
+      "baseSha": "bb76be2fbb65bbfcba101cb7d1a3a7594dca5bba",
+      "phaseSha": "58f576f5637be100ee2762ec76110d6a9200d70d",
+      "candidateSha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
+      "candidateBranch": "codex/architecture-checkpoint-editor",
+      "tag": "architecture-baseline-1.2",
+      "tagStatus": "canonical",
+      "qualityHandoffSha": "8910164e9411c173931914f5efab39961a04590e",
+      "localDefaultBefore": "59d09e46963639a53dcd286a5d91540ef74c4c15",
+      "observedDefaultSha": "bb76be2fbb65bbfcba101cb7d1a3a7594dca5bba",
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/ticket-editor/pull/1",
+      "mergedSha": "b8adac4d5b761a57b48b83cebd25cd552bd38511",
+      "mergedGithubQuality": {
+        "status": "passed",
+        "sha": "b8adac4d5b761a57b48b83cebd25cd552bd38511",
+        "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/46419201513"
+      }
+    },
+    "ticket-pdf": {
+      "remote": "https://github.com/octopus-domino/ticket-pdf",
+      "defaultBranch": "main",
+      "baseSha": "e237ae125d89d1434b3d7729c69243be546673e3",
+      "phaseSha": "6a88fe8c5511e240b36e17ba5ca06c1bfb6477c4",
+      "candidateSha": "23aed5c6719f1eaa5fe22c5ff196725376040302",
+      "candidateBranch": "codex/architecture-checkpoint-pdf",
+      "tag": "architecture-baseline-1.2",
+      "tagStatus": "canonical",
+      "qualityHandoffSha": "c98e7484fffd85da02cd96624b143aaadefebb70",
+      "implementationSha": "4c51d70af6b8243017cf192d4561a24d240316c2",
+      "observedDefaultSha": "e237ae125d89d1434b3d7729c69243be546673e3",
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/ticket-pdf/pull/1",
+      "mergedSha": "88d972ca3e9ff3e29dcd0f28884044e9dd9f3095",
+      "mergedGithubQuality": {
+        "status": "passed",
+        "sha": "88d972ca3e9ff3e29dcd0f28884044e9dd9f3095",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46417743007"
+      },
+      "validationCodeSha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223"
+    },
+    "ticket-infra": {
+      "remote": "https://github.com/octopus-domino/ticket-infra",
+      "defaultBranch": "main",
+      "baseSha": "3ade22148b8efb4f535e0f7565c515fdec8d88db",
+      "phaseSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e",
+      "candidateSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e",
+      "candidateBranch": "codex/architecture-checkpoint-infra",
+      "tag": "architecture-baseline-1.2",
+      "tagStatus": "canonical",
+      "qualityHandoffSha": "e652074c296be61e90c425afa0a6dcb278c07fbd",
+      "observedDefaultSha": "3ade22148b8efb4f535e0f7565c515fdec8d88db",
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/ticket-infra/pull/1",
+      "canonicalRef": "refs/tags/architecture-baseline-1.2",
+      "mergedShaLocator": "The tag resolves to the merge commit containing this manifest."
+    },
+    "private-jorney": {
+      "remote": "https://github.com/octopus-domino/private-jorney",
+      "defaultBranch": "main",
+      "baseSha": "d8ca76a1b3778846d937895775377a03d90dcb87",
+      "phaseSha": "39c3825957b9e38df93acc05c87cac7a4c3ccd9a",
+      "candidateSha": "39c3825957b9e38df93acc05c87cac7a4c3ccd9a",
+      "candidateBranch": "codex/architecture-checkpoint-journey",
+      "tag": "architecture-baseline-1.2",
+      "tagStatus": "canonical",
+      "qualityHandoffSha": "39c3825957b9e38df93acc05c87cac7a4c3ccd9a",
+      "observedDefaultSha": "d8ca76a1b3778846d937895775377a03d90dcb87",
+      "integrationStatus": "merged",
+      "pullRequest": "https://github.com/octopus-domino/private-jorney/pull/1",
+      "mergedSha": "1a1435d11b01ca95bdb5c412be7d323f66b2040c"
+    }
+  },
+  "infraImplementationSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e",
+  "infraMetadataLocator": "The annotated canonical tag resolves to the Infra main merge commit containing this manifest. infraImplementationSha identifies the unchanged implementation. The tree difference is this release manifest.",
+  "contracts": {
+    "journeyHandoff": {
+      "version": 1,
+      "messageType": "private-walk:complete",
+      "compatibleExtensions": "Optional notes, POI IDs, source and qualified photo references",
+      "adr": "ticket-pdf/docs/decisions/0004-private-journey-handoff.md"
+    },
+    "accountTrip": {
+      "version": 2,
+      "endpoint": "/api/routing/v1/trips",
+      "media": "Point-level photoRefs and photoCredits"
+    },
+    "persistence": {
+      "h2": "file",
+      "postgresqlSchemas": [
+        "public",
+        "routing"
+      ]
+    },
+    "actuator": {
+      "liveness": "/actuator/health/liveness",
+      "readiness": "/actuator/health/readiness",
+      "acceptedReadinessStatus": 200,
+      "acceptedReadinessBody": {
+        "status": "UP"
+      },
+      "visibility": "loopback"
+    }
+  },
+  "tools": {
+    "node": "24.22.0",
+    "npm": "11.19.1",
+    "maven": "3.9.9",
+    "jdk": "21.0.4",
+    "javaTarget": 17,
+    "python": "3.15",
+    "git": "2.33.0.windows.2",
+    "localCompose": "2.5.1",
+    "serverDocker": "29.9.3",
+    "serverCompose": "5.7.0"
+  },
+  "profiles": {
+    "composeStatic": [
+      "routing",
+      "gateway",
+      "api",
+      "api+ostrovok-mcp",
+      "api+postgres",
+      "api+postgres+walks",
+      "api+postgres+walks+tools",
+      "api+postgres+walks+tools+ostrovok-mcp"
+    ],
+    "phase12Runtime": [
+      "H2/Docker Travel off",
+      "PostgreSQL 17/PostGIS 3.5/Docker Travel on",
+      "H2/Windows JVM Travel on",
+      "Inline Tyk 120/160 MiB",
+      "Standalone Tyk 300/384 MiB"
+    ],
+    "editor": [
+      "default",
+      "Travel v1/v2",
+      "email-enabled",
+      "built Journey desktop",
+      "built Journey mobile"
+    ],
+    "journeyViewports": [
+      "desktop",
+      "android",
+      "small-android",
+      "android-landscape"
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "ticket-pdf-1.0.0.jar",
+      "sourceSha": "58b597b599f543125d5a796d8d5928c814eb4201",
+      "sha256": "b9dd8467f2d9e62666d2b07cf304493954728df32f81d9cee51c9d7762df6617",
+      "evidence": "previous-server-drills"
+    },
+    {
+      "name": "routing-service-1.0.0.jar",
+      "sourceSha": "58b597b599f543125d5a796d8d5928c814eb4201",
+      "sha256": "4ae961f38a606dc7e4e847498bd7cb14ed88bf1f4c1b38e39bad31d23c91c1c6",
+      "evidence": "previous-server-drills"
+    },
+    {
+      "name": "ticket-pdf-1.0.0.jar",
+      "sourceSha": "6a88fe8c5511e240b36e17ba5ca06c1bfb6477c4",
+      "sha256": "17e339cdb98e4523abc4ce9bc7263ed7df84973cdb3cb4f7d02aed0a2f26b3b7",
+      "evidence": "freeze-local-maven"
+    },
+    {
+      "name": "routing-service-1.0.0.jar",
+      "sourceSha": "6a88fe8c5511e240b36e17ba5ca06c1bfb6477c4",
+      "sha256": "9ccf3ba8332b2436ca2971d497395627cd9452d0635341978500a9afbecaa2bf",
+      "evidence": "freeze-local-maven"
+    }
+  ],
+  "runtimeEvidence": {
+    "restoreInfraSha": "dbee8d593ae1eae85d98fc7dd449832d002922cc",
+    "syntheticRtoSeconds": 138.806,
+    "additionalRestoreGuardsSha": "c7bb201ee083f453b4315c52872113abe28758bc",
+    "additionalFaultDrillSha": "4d2b627327bd2741530d20e67a013a8e66f09e7e"
+  },
+  "knownOpen": [
+    "ARC-016 coordinated backups and negative restore cases",
+    "ARC-017 synchronous interservice calls",
+    "ARC-018 independent PostgreSQL roles",
+    "ARC-023 media provenance",
+    "ARC-024 disabled Travel API status",
+    "ARC-025 OCR outage diagnostics",
+    "Additional Linux fault drills, PostgreSQL Travel off, and Testcontainers",
+    "Physical mobile devices and real SMTP delivery",
+    "Repeatability of release artifacts and Phase 1.3"
+  ],
+  "regression": {
+    "editor": {
+      "codeSha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
+      "typecheck": "passed",
+      "strictLint": "passed",
+      "architecture": "passed",
+      "productionBuild": "passed",
+      "unit": {
+        "passed": 432,
+        "failed": 0,
+        "skipped": 0
+      },
+      "coverage": {
+        "lines": 89.87,
+        "branches": 74.12,
+        "phase12Lines": 89.54,
+        "phase12Branches": 74.16,
+        "unchangedFiles": {
+          "count": 52,
+          "linesCovered": 4323,
+          "linesTotal": 4818,
+          "branchesCovered": 1274,
+          "branchesTotal": 1727
+        },
+        "thresholdPercent": 70,
+        "sameConfiguration": true,
+        "priorGenerationCasesReplayed": {
+          "passed": 2,
+          "failed": 0,
+          "description": "Dynamic array table rows and field bindings"
+        },
+        "unchangedFilesComparison": "Phase 1.2 versus the original integration candidate",
+        "originalCandidate": {
+          "lines": 88.79,
+          "branches": 74.12
+        }
+      },
+      "emailEnabled": {
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0
+      },
+      "defaultE2E": {
+        "passed": 140,
+        "failed": 0,
+        "skipped": 14
+      },
+      "travel": {
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0,
+        "profiles": {
+          "v1": {
+            "passed": 3,
+            "failed": 0,
+            "skipped": 0
+          },
+          "v2": {
+            "passed": 13,
+            "failed": 0,
+            "skipped": 0
+          }
+        }
+      },
+      "builtHandoff": {
+        "desktop": "passed",
+        "mobile": "passed"
+      },
+      "githubQuality": {
+        "status": "passed",
+        "sha": "35f03f91d6b3784dba37c13a34297859ec1193d5",
+        "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/46412450662"
+      },
+      "priorGithubQuality": {
+        "status": "failed",
+        "step": "npm run e2e",
+        "url": "https://github.com/octopus-domino/ticket-editor/actions/runs/45906193266"
+      },
+      "phase12c": {
+        "originalCandidateSha": "3326d67ec43ed8e598e1a6895185c08a95faa328",
+        "regressionReplay": {
+          "master": {
+            "passed": 0,
+            "failed": 2
+          },
+          "phase12": {
+            "passed": 2,
+            "failed": 0
+          },
+          "originalCandidate": {
+            "passed": 0,
+            "failed": 2
+          },
+          "finalCandidate": {
+            "passed": 2,
+            "failed": 0
+          }
+        },
+        "savedDocumentRoundTrip": "passed",
+        "localProfileTestsApplicationSha": "039b2e97cde223aa5cd665b7ae00b038954cf765",
+        "finalDelta": "GitHub Pages workflow only"
+      }
+    },
+    "backend": {
+      "mavenVerify": {
+        "command": "mvn -o -B verify",
+        "passed": 362,
+        "failed": 0,
+        "skipped": 6,
+        "architecture": "passed",
+        "evidence": "Windows JDK 21 targeting Java 17"
+      },
+      "priorGithubQuality": {
+        "status": "failed",
+        "step": "mvn -B verify",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/45905818574"
+      },
+      "candidateGithubQuality": {
+        "status": "passed",
+        "sha": "23aed5c6719f1eaa5fe22c5ff196725376040302",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46416789089"
+      },
+      "localFaultDrill": {
+        "ocr": "documented ARC-025",
+        "smtp": "repeat did not see the synthetic connection",
+        "remaining": "pending"
+      },
+      "mavenVerifyJdk17Baseline": {
+        "command": "mvn -o -B verify",
+        "passed": 362,
+        "failed": 0,
+        "skipped": 6,
+        "environment": "Windows with Temurin 17.0.21.1"
+      },
+      "originalFailureReplay": {
+        "status": "failed",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46396624206",
+        "failure": "EmbeddedImagePdfTest: native PDF did not paint scaled draw.io label runs"
+      },
+      "diagnosticFixCheck": {
+        "status": "passed",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46397444377"
+      },
+      "implementationGithubQuality": {
+        "status": "passed",
+        "sha": "4c51d70af6b8243017cf192d4561a24d240316c2",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46397831300"
+      },
+      "phase12cGenerationAndPdfContracts": {
+        "passed": 28,
+        "failed": 0,
+        "skipped": 0
+      },
+      "codeGithubQuality": {
+        "status": "passed",
+        "sha": "8b6b233faefb99ad61e9723d8dadf8fc9ebcb223",
+        "url": "https://github.com/octopus-domino/ticket-pdf/actions/runs/46398181922"
+      }
+    },
+    "journey": {
+      "unit": {
+        "passed": 110,
+        "failed": 0,
+        "skipped": 0
+      },
+      "webBuild": "passed",
+      "embeddedBuild": "passed",
+      "androidJvm": {
+        "passed": 14,
+        "failed": 0,
+        "skipped": 0
+      },
+      "e2e": {
+        "passed": 124,
+        "failed": 0,
+        "skipped": 0
+      },
+      "githubQuality": "no repository workflow",
+      "e2eBeforePhase12c": {
+        "passed": 120,
+        "failed": 4
+      }
+    },
+    "infra": {
+      "scriptsUnittest": {
+        "passed": 19,
+        "failed": 0,
+        "skipped": 0
+      },
+      "mainUnittestAttempt": {
+        "passed": 16,
+        "failed": 6,
+        "skipped": 0,
+        "failure": "Windows subprocess timeout"
+      },
+      "mainUnittestRepeat": {
+        "passed": 22,
+        "failed": 0
+      },
+      "composeConfig": {
+        "passed": 8,
+        "failed": 0
+      },
+      "resourceBudget": {
+        "inline": "passed",
+        "standalone": "passed",
+        "invalidBudget": "rejected"
+      },
+      "githubQuality": "no repository workflow",
+      "phase12cRepeat": {
+        "sourceSha": "fd134ba71bf0649c05c65d4811e6ba7469b7bc5b",
+        "scriptsUnittestPassed": 19,
+        "mainUnittestPassed": 22,
+        "composeProfilesPassed": 8,
+        "failed": 0
+      }
+    }
+  },
+  "reportPath": "ticket-pdf/docs/ARCHITECTURE-BASELINE-1.2.md",
+  "phase12ResultsPath": "ticket-pdf/docs/BASELINE-AFTER.md",
+  "finalization": {
+    "date": "2026-11-30",
+    "status": "frozen",
+    "mainBranchesMerged": true,
+    "canonicalTagsPublished": true,
+    "sourceRestore": "Fetch the annotated tag in a clean checkout for each repository and compare the peeled commit with mergedSha or the Infra tag locator.",
+    "tagRestore": "Verify the common tag and its annotation in all four clean checkouts.",
+    "productionDeploy": "not-performed",
+    "serverDrillsRepeated": false,
+    "publishedPullRequests": {
+      "ticket-editor": [
+        "https://github.com/octopus-domino/ticket-editor/pull/1"
+      ],
+      "ticket-pdf": [
+        "https://github.com/octopus-domino/ticket-pdf/pull/1"
+      ],
+      "ticket-infra": [
+        "https://github.com/octopus-domino/ticket-infra/pull/1"
+      ],
+      "private-jorney": [
+        "https://github.com/octopus-domino/private-jorney/pull/1"
+      ]
+    },
+    "branchProtection": {
+      "publicRulesets": "No rules returned for the main branches",
+      "classicProtected": false,
+      "requiredStatusChecks": []
+    },
+    "deployTriggers": {
+      "ticket-editor": "GitHub Pages uses manual workflow_dispatch restricted to master. Quality runs on push and pull_request.",
+      "ticket-pdf": "Only Quality workflow",
+      "ticket-infra": "No repository workflow",
+      "private-jorney": "No repository workflow"
+    },
+    "blockers": [],
+    "infraPreviousMetadataSha": "a1ebda4131a7b5671d45bd90d02fc133fab06a21",
+    "editorPages": {
+      "separateReviewSha": "ec6b47e7e2bccd60dec6607040af36b9169c9c06",
+      "observedPagesUrl": "https://octopus-domino.github.io/ticket-editor/",
+      "repositoryPagesSettings": "GitHub Actions source. The github-pages environment permits master only.",
+      "customDomain": null
+    },
+    "scope": "Canonical source checkpoint when the annotated tag is published for all four repositories",
+    "deploymentAudit": {
+      "repositoryWebhooks": "No hooks configured in the four repositories.",
+      "tagEvents": "No publication workflow triggered by tag creation. Editor and Backend Quality run on push.",
+      "productionSite": "codoc.site"
+    }
+  }
+}

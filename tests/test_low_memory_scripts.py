@@ -7,8 +7,11 @@ import json
 import os
 from pathlib import Path
 import shutil
+import shlex
+import signal
 import subprocess
 import tempfile
+import time
 import unittest
 import sys
 
@@ -19,6 +22,95 @@ BASH=str(GIT_BASH) if os.name=='nt' and GIT_BASH.exists() else shutil.which('bas
 def posix(path):
     path=path.resolve()
     return '/'+path.drive[0].lower()+path.as_posix()[2:] if os.name=='nt' else str(path)
+
+def windows_process_job(pid):
+    import ctypes
+    from ctypes import wintypes
+
+    kernel = ctypes.WinDLL('kernel32', use_last_error=True)
+    kernel.CreateJobObjectW.argtypes = (wintypes.LPVOID, wintypes.LPCWSTR)
+    kernel.CreateJobObjectW.restype = wintypes.HANDLE
+    kernel.OpenProcess.argtypes = (wintypes.DWORD, wintypes.BOOL, wintypes.DWORD)
+    kernel.OpenProcess.restype = wintypes.HANDLE
+    kernel.AssignProcessToJobObject.argtypes = (wintypes.HANDLE, wintypes.HANDLE)
+    kernel.TerminateJobObject.argtypes = (wintypes.HANDLE, wintypes.UINT)
+    kernel.CloseHandle.argtypes = (wintypes.HANDLE,)
+
+    job = kernel.CreateJobObjectW(None, None)
+    if not job:
+        return None
+    process = kernel.OpenProcess(0x0100 | 0x0001, False, pid)  # PROCESS_SET_QUOTA | PROCESS_TERMINATE
+    try:
+        if process and kernel.AssignProcessToJobObject(job, process):
+            return (lambda: kernel.TerminateJobObject(job, 1), lambda: kernel.CloseHandle(job))
+    finally:
+        if process:
+            kernel.CloseHandle(process)
+    kernel.CloseHandle(job)
+    return None
+
+def run_fixture_process(args, root, env, timeout=120):
+    command = args
+    if os.name == 'nt':
+        # Hold the launcher before it forks, so every descendant starts inside the job.
+        launch = ("import subprocess, sys\n"
+                  "if not sys.stdin.buffer.read(1):\n"
+                  "    sys.exit(1)\n"
+                  "sys.exit(subprocess.call(sys.argv[1:], stdin=subprocess.DEVNULL))")
+        command = [sys.executable, '-c', launch, *args]
+    # File-backed output remains readable even when a child inherits the handles.
+    with (root / 'stdout.log').open('w+', encoding='utf-8') as stdout, \
+         (root / 'stderr.log').open('w+', encoding='utf-8') as stderr:
+        stdin = subprocess.PIPE if os.name == 'nt' else subprocess.DEVNULL
+        with subprocess.Popen(command, cwd=root, env=env, stdin=stdin, stdout=stdout, stderr=stderr,
+                              start_new_session=os.name != 'nt') as process:
+            job = windows_process_job(process.pid) if os.name == 'nt' else None
+            terminate_job, close_job = job or (None, None)
+            try:
+                if process.stdin:
+                    with process.stdin:
+                        process.stdin.write(b'\n')
+                process.wait(timeout=timeout)
+            except subprocess.TimeoutExpired:
+                if os.name == 'nt':
+                    if not terminate_job or not terminate_job():
+                        try:
+                            subprocess.run(['taskkill', '/PID', str(process.pid), '/T', '/F'],
+                                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                                           check=False, timeout=10)
+                        except subprocess.TimeoutExpired:
+                            pass
+                        finally:
+                            if process.poll() is None:
+                                process.kill()
+                else:
+                    try:
+                        os.killpg(process.pid, signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+                process.wait()
+                raise
+            finally:
+                if close_job:
+                    close_job()
+        stdout.seek(0)
+        stderr.seek(0)
+        return subprocess.CompletedProcess(args, process.returncode, stdout.read(), stderr.read())
+
+class FixtureProcessTest(unittest.TestCase):
+    def test_timeout_stops_descendants_with_inherited_output(self):
+        (WORKSPACE / 'temp').mkdir(exist_ok=True)
+        root = Path(tempfile.mkdtemp(prefix='process-timeout-', dir=WORKSPACE / 'temp'))
+        child = ("from pathlib import Path; import time; Path('started').touch(); "
+                 "time.sleep(3); Path('escaped').touch()")
+        parent = ("import subprocess, sys, time; "
+                  "subprocess.Popen([sys.executable, '-c', sys.argv[1]]); time.sleep(8)")
+        with self.assertRaises(subprocess.TimeoutExpired):
+            run_fixture_process([sys.executable, '-c', parent, child], root, os.environ, timeout=1.5)
+        self.assertTrue((root / 'started').is_file())
+        deadline = (root / 'started').stat().st_mtime + 3.25
+        time.sleep(max(0, deadline - time.time()))
+        self.assertFalse((root / 'escaped').exists())
 
 class ScriptsTest(unittest.TestCase):
     def fixture(self,mode='pg',**extra):
@@ -67,7 +159,8 @@ class ScriptsTest(unittest.TestCase):
         (root/'state.json').write_text(json.dumps(state))
         (root/'meminfo').write_text('MemTotal: 4194304 kB\nMemAvailable: '+str(extra.pop('available',3200)*1024)+' kB\n')
         bindir=root/'bin';bindir.mkdir()
-        (bindir/'docker').write_bytes(b'#!/usr/bin/env bash\nexec python "$FAKE_DOCKER_PY" "$@"\n')
+        interpreter = shlex.quote(posix(Path(sys.executable)))
+        (bindir/'docker').write_bytes(f'#!/usr/bin/env bash\nexec {interpreter} "$FAKE_DOCKER_PY" "$@"\n'.encode())
         (bindir/'flock').write_bytes(b'#!/usr/bin/env bash\n[[ "${FAKE_LOCK_BUSY:-}" != 1 ]]\n')
         (bindir/'curl').write_bytes(b'#!/usr/bin/env bash\nif [[ "$*" == *http_code* ]]; then echo 401; else echo "{}"; fi\n')
         for command in bindir.iterdir():command.chmod(0o755)
@@ -81,7 +174,7 @@ class ScriptsTest(unittest.TestCase):
         return root,env
 
     def run_script(self,root,env,script,*arguments):
-        completed=subprocess.run([BASH,script,*arguments],cwd=root,env=env,capture_output=True,text=True,timeout=120)
+        completed=run_fixture_process([BASH,script,*arguments],root,env)
         (root/'last-output.txt').write_text(completed.stdout+completed.stderr)
         return completed,json.loads((root/'state.json').read_text())
 
@@ -164,6 +257,7 @@ class ScriptsTest(unittest.TestCase):
         root,env=self.fixture('legacy',FAKE_FAIL_IMPORT=1)
         result,state=self.run_script(root,env,'ticket-infra/scripts/migrate-postgres.sh','--migrate')
         self.assertEqual(result.returncode,37,result.stdout+result.stderr)
+        self.assertTrue(state['routing_sql_received'])
         self.assertFalse(state['containers']['legacy']['running'])
         self.assertFalse((root/'.postgres.env').exists())
         self.assertFalse(state['builder_running'])
@@ -232,7 +326,7 @@ class ScriptsTest(unittest.TestCase):
         driver=root/'test-powershell.ps1'
         driver.write_bytes(b'function docker { & $env:FAKE_PYTHON $env:FAKE_DOCKER_PY @args; $global:LASTEXITCODE=$LASTEXITCODE }\n& "$PSScriptRoot/ticket-infra/build.ps1"\nexit $LASTEXITCODE\n')
         env=dict(env,FAKE_PYTHON=sys.executable)
-        result=subprocess.run([shell,'-NoProfile','-File',str(driver)],cwd=root,env=env,capture_output=True,text=True,timeout=120)
+        result=run_fixture_process([shell,'-NoProfile','-File',str(driver)],root,env)
         (root/'last-output.txt').write_text(result.stdout+result.stderr)
         return result,json.loads((root/'state.json').read_text())
 

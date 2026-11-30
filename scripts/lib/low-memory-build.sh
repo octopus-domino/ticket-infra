@@ -109,6 +109,10 @@ codoc_start_postgres_app() {
   else
     "${COMPOSE[@]}" up -d --no-build --wait --wait-timeout 300 app gateway
   fi
+}
+
+codoc_accept_postgres_routing() {
+  "${COMPOSE[@]}" up -d --no-build --wait --wait-timeout 120 routing
   codoc_check_routing_proxy "$("${COMPOSE[@]}" ps -q app)"
 }
 
