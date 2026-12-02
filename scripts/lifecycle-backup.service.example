@@ -1,0 +1,9 @@
+[Unit]
+Description=CoDoc offline disposable lifecycle backup
+After=docker.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/codoc-lifecycle/fixture-backup.env
+UMask=0077
+ExecStart=/usr/bin/python3 /opt/codoc/ticket-infra/scripts/account_lifecycle.py --target ${LIFECYCLE_TARGET} --scope ${LIFECYCLE_SCOPE} --driver ${LIFECYCLE_DRIVER} backup --snapshot-root ${LIFECYCLE_SNAPSHOTS} --ledger ${LIFECYCLE_LEDGER} --current-checkpoint ${LIFECYCLE_CHECKPOINT} --staging ${LIFECYCLE_STAGING} --document-jar ${LIFECYCLE_DOCUMENT_JAR} --routing-jar ${LIFECYCLE_ROUTING_JAR}

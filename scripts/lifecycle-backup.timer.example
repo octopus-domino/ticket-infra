@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily CoDoc offline disposable snapshot
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+Unit=lifecycle-backup.service
+
+[Install]
+WantedBy=timers.target

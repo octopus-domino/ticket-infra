@@ -1,0 +1,960 @@
+Repo	Package	Locked version	License declaration	Use candidate	Dependency	Metadata source	Status
+ticket-editor	@adobe/css-tools	4.5.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@adobe/css-tools/package.json	METADATA
+ticket-editor	@ampproject/remapping	2.3.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@ampproject/remapping/package.json	METADATA
+ticket-editor	@asamuzakjp/css-color	7.1.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@asamuzakjp/css-color/package.json	METADATA
+ticket-editor	lru-cache	11.5.3	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/@asamuzakjp/css-color/node_modules/lru-cache/package.json	METADATA
+ticket-editor	@asamuzakjp/dom-selector	10.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/@asamuzakjp/dom-selector/package.json	METADATA
+ticket-editor	lru-cache	11.5.3	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/@asamuzakjp/dom-selector/node_modules/lru-cache/package.json	METADATA
+ticket-editor	@babel/code-frame	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/code-frame/package.json	METADATA
+ticket-editor	@babel/compat-data	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/compat-data/package.json	METADATA
+ticket-editor	@babel/core	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/core/package.json	METADATA
+ticket-editor	@babel/generator	7.29.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/generator/package.json	METADATA
+ticket-editor	@babel/helper-compilation-targets	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-compilation-targets/package.json	METADATA
+ticket-editor	@babel/helper-globals	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-globals/package.json	METADATA
+ticket-editor	@babel/helper-module-imports	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-module-imports/package.json	METADATA
+ticket-editor	@babel/helper-module-transforms	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-module-transforms/package.json	METADATA
+ticket-editor	@babel/helper-plugin-utils	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-plugin-utils/package.json	METADATA
+ticket-editor	@babel/helper-string-parser	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-string-parser/package.json	METADATA
+ticket-editor	@babel/helper-validator-identifier	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-validator-identifier/package.json	METADATA
+ticket-editor	@babel/helper-validator-option	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helper-validator-option/package.json	METADATA
+ticket-editor	@babel/helpers	7.29.10	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/helpers/package.json	METADATA
+ticket-editor	@babel/parser	7.29.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/parser/package.json	METADATA
+ticket-editor	@babel/plugin-transform-react-jsx-self	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/plugin-transform-react-jsx-self/package.json	METADATA
+ticket-editor	@babel/plugin-transform-react-jsx-source	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/plugin-transform-react-jsx-source/package.json	METADATA
+ticket-editor	@babel/runtime	7.29.10	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/runtime/package.json	METADATA
+ticket-editor	@babel/template	7.29.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/template/package.json	METADATA
+ticket-editor	@babel/traverse	7.29.10	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/traverse/package.json	METADATA
+ticket-editor	@babel/types	7.29.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/@babel/types/package.json	METADATA
+ticket-editor	@bcoe/v8-coverage	0.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/@bcoe/v8-coverage/package.json	METADATA
+ticket-editor	@bramus/specificity	2.4.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/@bramus/specificity/package.json	METADATA
+ticket-editor	@csstools/color-helpers	6.1.2	MIT-0	development	other	ticket-editor/package-lock.json; node_modules/@csstools/color-helpers/package.json	METADATA
+ticket-editor	@csstools/css-calc	3.4.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/@csstools/css-calc/package.json	METADATA
+ticket-editor	@csstools/css-color-parser	4.2.6	MIT	development	other	ticket-editor/package-lock.json; node_modules/@csstools/css-color-parser/package.json	METADATA
+ticket-editor	@csstools/css-parser-algorithms	4.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@csstools/css-parser-algorithms/package.json	METADATA
+ticket-editor	@csstools/css-syntax-patches-for-csstree	1.1.15	MIT-0	development	other	ticket-editor/package-lock.json; node_modules/@csstools/css-syntax-patches-for-csstree/package.json	METADATA
+ticket-editor	@csstools/css-tokenizer	4.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@csstools/css-tokenizer/package.json	METADATA
+ticket-editor	@esbuild/aix-ppc64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/android-arm	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/android-arm64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/android-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/darwin-arm64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/darwin-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/freebsd-arm64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/freebsd-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-arm	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-arm64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-ia32	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-loong64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-mips64el	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-ppc64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-riscv64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-s390x	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/linux-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/netbsd-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/openbsd-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/sunos-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/win32-arm64	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/win32-ia32	0.21.5	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@esbuild/win32-x64	0.21.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/@esbuild/win32-x64/package.json	METADATA
+ticket-editor	@eslint-community/eslint-utils	4.10.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint-community/eslint-utils/package.json	METADATA
+ticket-editor	eslint-visitor-keys	3.4.3	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@eslint-community/eslint-utils/node_modules/eslint-visitor-keys/package.json	METADATA
+ticket-editor	@eslint-community/regexpp	4.12.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint-community/regexpp/package.json	METADATA
+ticket-editor	@eslint/config-array	0.21.2	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@eslint/config-array/package.json	METADATA
+ticket-editor	@eslint/config-helpers	0.4.2	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@eslint/config-helpers/package.json	METADATA
+ticket-editor	@eslint/core	0.17.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@eslint/core/package.json	METADATA
+ticket-editor	@eslint/eslintrc	3.3.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint/eslintrc/package.json	METADATA
+ticket-editor	ajv	6.15.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint/eslintrc/node_modules/ajv/package.json	METADATA
+ticket-editor	globals	14.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint/eslintrc/node_modules/globals/package.json	METADATA
+ticket-editor	ignore	5.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint/eslintrc/node_modules/ignore/package.json	METADATA
+ticket-editor	json-schema-traverse	0.4.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint/eslintrc/node_modules/json-schema-traverse/package.json	METADATA
+ticket-editor	@eslint/js	9.39.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/@eslint/js/package.json	METADATA
+ticket-editor	@eslint/object-schema	2.1.7	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@eslint/object-schema/package.json	METADATA
+ticket-editor	@eslint/plugin-kit	0.4.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@eslint/plugin-kit/package.json	METADATA
+ticket-editor	@exodus/bytes	1.16.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@exodus/bytes/package.json	METADATA
+ticket-editor	@humanfs/core	0.19.2	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@humanfs/core/package.json	METADATA
+ticket-editor	@humanfs/node	0.16.8	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@humanfs/node/package.json	METADATA
+ticket-editor	@humanfs/types	0.15.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@humanfs/types/package.json	METADATA
+ticket-editor	@humanwhocodes/module-importer	1.0.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@humanwhocodes/module-importer/package.json	METADATA
+ticket-editor	@humanwhocodes/retry	0.4.3	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@humanwhocodes/retry/package.json	METADATA
+ticket-editor	@isaacs/cliui	8.0.2	ISC	development	other	ticket-editor/package-lock.json; node_modules/@isaacs/cliui/package.json	METADATA
+ticket-editor	@istanbuljs/schema	0.1.6	MIT	development	other	ticket-editor/package-lock.json; node_modules/@istanbuljs/schema/package.json	METADATA
+ticket-editor	@jridgewell/gen-mapping	0.3.13	MIT	development	other	ticket-editor/package-lock.json; node_modules/@jridgewell/gen-mapping/package.json	METADATA
+ticket-editor	@jridgewell/remapping	2.3.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/@jridgewell/remapping/package.json	METADATA
+ticket-editor	@jridgewell/resolve-uri	3.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@jridgewell/resolve-uri/package.json	METADATA
+ticket-editor	@jridgewell/sourcemap-codec	1.6.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@jridgewell/sourcemap-codec/package.json	METADATA
+ticket-editor	@jridgewell/trace-mapping	0.3.31	MIT	development	other	ticket-editor/package-lock.json; node_modules/@jridgewell/trace-mapping/package.json	METADATA
+ticket-editor	@js-temporal/polyfill	0.5.1	ISC	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@js-temporal/polyfill/package.json	METADATA
+ticket-editor	@mapbox/jsonlint-lines-primitives	2.0.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@mapbox/jsonlint-lines-primitives/package.json	METADATA
+ticket-editor	@mapbox/point-geometry	1.1.0	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@mapbox/point-geometry/package.json	METADATA
+ticket-editor	@mapbox/tiny-sdf	2.3.0	BSD-2-Clause	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@mapbox/tiny-sdf/package.json	METADATA
+ticket-editor	@mapbox/unitbezier	1.0.0	BSD-2-Clause	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@mapbox/unitbezier/package.json	METADATA
+ticket-editor	@mapbox/vector-tile	3.0.0	BSD-3-Clause	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@mapbox/vector-tile/package.json	METADATA
+ticket-editor	@maplibre/geojson-vt	6.3.1	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@maplibre/geojson-vt/package.json	METADATA
+ticket-editor	@maplibre/maplibre-gl-style-spec	26.6.0	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@maplibre/maplibre-gl-style-spec/package.json	METADATA
+ticket-editor	@maplibre/mlt	1.3.0	(MIT OR Apache-2.0)	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@maplibre/mlt/package.json	METADATA
+ticket-editor	@maplibre/vt-pbf	4.3.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@maplibre/vt-pbf/package.json	METADATA
+ticket-editor	@napi-rs/lzma-linux-x64-gnu	1.5.1	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@nodelib/fs.scandir	2.1.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/@nodelib/fs.scandir/package.json	METADATA
+ticket-editor	@nodelib/fs.stat	2.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/@nodelib/fs.stat/package.json	METADATA
+ticket-editor	@nodelib/fs.walk	1.2.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/@nodelib/fs.walk/package.json	METADATA
+ticket-editor	@pkgjs/parseargs	0.11.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@pkgjs/parseargs/package.json	METADATA
+ticket-editor	@playwright/test	1.64.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@playwright/test/package.json	METADATA
+ticket-editor	@popperjs/core	2.11.8	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@popperjs/core/package.json	METADATA
+ticket-editor	@remirror/core-constants	3.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@remirror/core-constants/package.json	METADATA
+ticket-editor	@remix-run/router	1.23.4	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@remix-run/router/package.json	METADATA
+ticket-editor	@rolldown/pluginutils	1.0.0-beta.27	MIT	development	other	ticket-editor/package-lock.json; node_modules/@rolldown/pluginutils/package.json	METADATA
+ticket-editor	@rollup/rollup-android-arm-eabi	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-android-arm64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-darwin-arm64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-darwin-x64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-freebsd-arm64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-freebsd-x64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-arm-gnueabihf	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-arm-musleabihf	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-arm64-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-arm64-musl	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-loong64-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-loong64-musl	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-ppc64-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-ppc64-musl	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-riscv64-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-riscv64-musl	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-s390x-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-x64-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-linux-x64-musl	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-openbsd-x64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-openharmony-arm64	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-win32-arm64-msvc	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-win32-ia32-msvc	4.64.12	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	@rollup/rollup-win32-x64-gnu	4.64.12	MIT	development	other	ticket-editor/package-lock.json; node_modules/@rollup/rollup-win32-x64-gnu/package.json	METADATA
+ticket-editor	@rollup/rollup-win32-x64-msvc	4.64.12	MIT	development	other	ticket-editor/package-lock.json; node_modules/@rollup/rollup-win32-x64-msvc/package.json	METADATA
+ticket-editor	@sentry/browser	11.10.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/browser/package.json	METADATA
+ticket-editor	@sentry/browser-utils	11.10.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/browser-utils/package.json	METADATA
+ticket-editor	@sentry/conventions	0.29.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/conventions/package.json	METADATA
+ticket-editor	@sentry/core	11.10.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/core/package.json	METADATA
+ticket-editor	@sentry/feedback	11.10.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/feedback/package.json	METADATA
+ticket-editor	@sentry/react	11.10.0	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@sentry/react/package.json	METADATA
+ticket-editor	@sentry/replay	11.10.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/replay/package.json	METADATA
+ticket-editor	@sentry/replay-canvas	11.10.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@sentry/replay-canvas/package.json	METADATA
+ticket-editor	@size-limit/file	11.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@size-limit/file/package.json	METADATA
+ticket-editor	@testing-library/dom	10.4.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@testing-library/dom/package.json	METADATA
+ticket-editor	@testing-library/jest-dom	7.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@testing-library/jest-dom/package.json	METADATA
+ticket-editor	dom-accessibility-api	0.6.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/@testing-library/jest-dom/node_modules/dom-accessibility-api/package.json	METADATA
+ticket-editor	@testing-library/react	16.3.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/@testing-library/react/package.json	METADATA
+ticket-editor	@testing-library/user-event	14.6.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/@testing-library/user-event/package.json	METADATA
+ticket-editor	@tiptap/core	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/core/package.json	METADATA
+ticket-editor	@tiptap/extension-blockquote	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-blockquote/package.json	METADATA
+ticket-editor	@tiptap/extension-bold	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-bold/package.json	METADATA
+ticket-editor	@tiptap/extension-bubble-menu	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-bubble-menu/package.json	METADATA
+ticket-editor	@tiptap/extension-bullet-list	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-bullet-list/package.json	METADATA
+ticket-editor	@tiptap/extension-code	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-code/package.json	METADATA
+ticket-editor	@tiptap/extension-code-block	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-code-block/package.json	METADATA
+ticket-editor	@tiptap/extension-color	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-color/package.json	METADATA
+ticket-editor	@tiptap/extension-document	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-document/package.json	METADATA
+ticket-editor	@tiptap/extension-dropcursor	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-dropcursor/package.json	METADATA
+ticket-editor	@tiptap/extension-floating-menu	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-floating-menu/package.json	METADATA
+ticket-editor	@tiptap/extension-font-family	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-font-family/package.json	METADATA
+ticket-editor	@tiptap/extension-gapcursor	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-gapcursor/package.json	METADATA
+ticket-editor	@tiptap/extension-hard-break	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-hard-break/package.json	METADATA
+ticket-editor	@tiptap/extension-heading	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-heading/package.json	METADATA
+ticket-editor	@tiptap/extension-highlight	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-highlight/package.json	METADATA
+ticket-editor	@tiptap/extension-history	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-history/package.json	METADATA
+ticket-editor	@tiptap/extension-horizontal-rule	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-horizontal-rule/package.json	METADATA
+ticket-editor	@tiptap/extension-italic	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-italic/package.json	METADATA
+ticket-editor	@tiptap/extension-link	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-link/package.json	METADATA
+ticket-editor	@tiptap/extension-list-item	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-list-item/package.json	METADATA
+ticket-editor	@tiptap/extension-ordered-list	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-ordered-list/package.json	METADATA
+ticket-editor	@tiptap/extension-paragraph	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-paragraph/package.json	METADATA
+ticket-editor	@tiptap/extension-strike	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-strike/package.json	METADATA
+ticket-editor	@tiptap/extension-table	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-table/package.json	METADATA
+ticket-editor	@tiptap/extension-table-cell	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-table-cell/package.json	METADATA
+ticket-editor	@tiptap/extension-table-header	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-table-header/package.json	METADATA
+ticket-editor	@tiptap/extension-table-row	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-table-row/package.json	METADATA
+ticket-editor	@tiptap/extension-text	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/extension-text/package.json	METADATA
+ticket-editor	@tiptap/extension-text-align	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-text-align/package.json	METADATA
+ticket-editor	@tiptap/extension-text-style	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-text-style/package.json	METADATA
+ticket-editor	@tiptap/extension-underline	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/extension-underline/package.json	METADATA
+ticket-editor	@tiptap/pm	2.27.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@tiptap/pm/package.json	METADATA
+ticket-editor	@tiptap/react	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/react/package.json	METADATA
+ticket-editor	@tiptap/starter-kit	2.27.3	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/@tiptap/starter-kit/package.json	METADATA
+ticket-editor	@types/aria-query	5.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/aria-query/package.json	METADATA
+ticket-editor	@types/babel__core	7.20.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/babel__core/package.json	METADATA
+ticket-editor	@types/babel__generator	7.27.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/babel__generator/package.json	METADATA
+ticket-editor	@types/babel__template	7.4.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/babel__template/package.json	METADATA
+ticket-editor	@types/babel__traverse	7.28.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/babel__traverse/package.json	METADATA
+ticket-editor	@types/estree	1.0.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/estree/package.json	METADATA
+ticket-editor	@types/geojson	7946.0.16	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/geojson/package.json	METADATA
+ticket-editor	@types/json-schema	7.0.15	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/json-schema/package.json	METADATA
+ticket-editor	@types/leaflet	1.9.12	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/leaflet/package.json	METADATA
+ticket-editor	@types/linkify-it	5.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/linkify-it/package.json	METADATA
+ticket-editor	@types/markdown-it	14.2.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/markdown-it/package.json	METADATA
+ticket-editor	@types/mdurl	2.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/mdurl/package.json	METADATA
+ticket-editor	@types/node	20.19.43	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/node/package.json	METADATA
+ticket-editor	@types/prop-types	15.7.15	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/prop-types/package.json	METADATA
+ticket-editor	@types/react	18.3.31	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/react/package.json	METADATA
+ticket-editor	@types/react-dom	18.3.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/react-dom/package.json	METADATA
+ticket-editor	@types/react-reconciler	0.28.9	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/react-reconciler/package.json	METADATA
+ticket-editor	@types/tz-lookup	6.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/@types/tz-lookup/package.json	METADATA
+ticket-editor	@types/use-sync-external-store	0.0.6	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/@types/use-sync-external-store/package.json	METADATA
+ticket-editor	@typescript-eslint/eslint-plugin	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/eslint-plugin/package.json	METADATA
+ticket-editor	@typescript-eslint/parser	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/parser/package.json	METADATA
+ticket-editor	@typescript-eslint/project-service	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/project-service/package.json	METADATA
+ticket-editor	@typescript-eslint/scope-manager	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/scope-manager/package.json	METADATA
+ticket-editor	@typescript-eslint/tsconfig-utils	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/tsconfig-utils/package.json	METADATA
+ticket-editor	@typescript-eslint/type-utils	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/type-utils/package.json	METADATA
+ticket-editor	@typescript-eslint/types	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/types/package.json	METADATA
+ticket-editor	@typescript-eslint/typescript-estree	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/typescript-estree/package.json	METADATA
+ticket-editor	balanced-match	4.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/typescript-estree/node_modules/balanced-match/package.json	METADATA
+ticket-editor	brace-expansion	5.0.12	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion/package.json	METADATA
+ticket-editor	minimatch	10.2.6	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch/package.json	METADATA
+ticket-editor	semver	7.8.6	ISC	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/typescript-estree/node_modules/semver/package.json	METADATA
+ticket-editor	@typescript-eslint/utils	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/utils/package.json	METADATA
+ticket-editor	@typescript-eslint/visitor-keys	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/visitor-keys/package.json	METADATA
+ticket-editor	eslint-visitor-keys	5.0.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys/package.json	METADATA
+ticket-editor	@vitejs/plugin-react	4.7.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitejs/plugin-react/package.json	METADATA
+ticket-editor	@vitest/coverage-v8	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/coverage-v8/package.json	METADATA
+ticket-editor	@vitest/expect	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/expect/package.json	METADATA
+ticket-editor	@vitest/mocker	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/mocker/package.json	METADATA
+ticket-editor	@vitest/pretty-format	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/pretty-format/package.json	METADATA
+ticket-editor	@vitest/runner	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/runner/package.json	METADATA
+ticket-editor	@vitest/snapshot	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/snapshot/package.json	METADATA
+ticket-editor	@vitest/spy	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/spy/package.json	METADATA
+ticket-editor	@vitest/utils	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/@vitest/utils/package.json	METADATA
+ticket-editor	acorn	8.19.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/acorn/package.json	METADATA
+ticket-editor	acorn-jsx	5.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/acorn-jsx/package.json	METADATA
+ticket-editor	acorn-jsx-walk	2.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/acorn-jsx-walk/package.json	METADATA
+ticket-editor	acorn-loose	8.5.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/acorn-loose/package.json	METADATA
+ticket-editor	acorn-walk	8.3.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/acorn-walk/package.json	METADATA
+ticket-editor	ajv	8.20.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/ajv/package.json	METADATA
+ticket-editor	ansi-regex	6.4.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/ansi-regex/package.json	METADATA
+ticket-editor	ansi-styles	4.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/ansi-styles/package.json	METADATA
+ticket-editor	argparse	2.0.1	Python-2.0	runtime candidate	other	ticket-editor/package-lock.json; node_modules/argparse/package.json	METADATA
+ticket-editor	aria-query	5.3.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/aria-query/package.json	METADATA
+ticket-editor	array-buffer-byte-length	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/array-buffer-byte-length/package.json	METADATA
+ticket-editor	array-includes	3.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/array-includes/package.json	METADATA
+ticket-editor	array-union	2.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/array-union/package.json	METADATA
+ticket-editor	array.prototype.findlast	1.2.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/array.prototype.findlast/package.json	METADATA
+ticket-editor	array.prototype.flat	1.3.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/array.prototype.flat/package.json	METADATA
+ticket-editor	array.prototype.flatmap	1.3.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/array.prototype.flatmap/package.json	METADATA
+ticket-editor	array.prototype.tosorted	1.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/array.prototype.tosorted/package.json	METADATA
+ticket-editor	arraybuffer.prototype.slice	1.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/arraybuffer.prototype.slice/package.json	METADATA
+ticket-editor	assertion-error	2.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/assertion-error/package.json	METADATA
+ticket-editor	async	3.2.6	MIT	development	other	ticket-editor/package-lock.json; node_modules/async/package.json	METADATA
+ticket-editor	async-function	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/async-function/package.json	METADATA
+ticket-editor	available-typed-arrays	1.0.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/available-typed-arrays/package.json	METADATA
+ticket-editor	balanced-match	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/balanced-match/package.json	METADATA
+ticket-editor	baseline-browser-mapping	2.11.30	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/baseline-browser-mapping/package.json	METADATA
+ticket-editor	bidi-js	1.1.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/bidi-js/package.json	METADATA
+ticket-editor	bignumber.js	9.3.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/bignumber.js/package.json	METADATA
+ticket-editor	brace-expansion	1.1.21	MIT	development	other	ticket-editor/package-lock.json; node_modules/brace-expansion/package.json	METADATA
+ticket-editor	braces	3.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/braces/package.json	METADATA
+ticket-editor	browserslist	4.29.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/browserslist/package.json	METADATA
+ticket-editor	bytes-iec	3.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/bytes-iec/package.json	METADATA
+ticket-editor	cac	6.7.14	MIT	development	other	ticket-editor/package-lock.json; node_modules/cac/package.json	METADATA
+ticket-editor	call-bind	1.0.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/call-bind/package.json	METADATA
+ticket-editor	call-bind-apply-helpers	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/call-bind-apply-helpers/package.json	METADATA
+ticket-editor	call-bound	1.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/call-bound/package.json	METADATA
+ticket-editor	callsites	3.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/callsites/package.json	METADATA
+ticket-editor	caniuse-lite	1.0.30001818	CC-BY-4.0	development	other	ticket-editor/package-lock.json; node_modules/caniuse-lite/package.json	METADATA
+ticket-editor	chai	5.3.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/chai/package.json	METADATA
+ticket-editor	chalk	4.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/chalk/package.json	METADATA
+ticket-editor	check-error	2.1.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/check-error/package.json	METADATA
+ticket-editor	chokidar	4.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/chokidar/package.json	METADATA
+ticket-editor	color-convert	2.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/color-convert/package.json	METADATA
+ticket-editor	color-name	1.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/color-name/package.json	METADATA
+ticket-editor	commander	13.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/commander/package.json	METADATA
+ticket-editor	commondir	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/commondir/package.json	METADATA
+ticket-editor	concat-map	0.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/concat-map/package.json	METADATA
+ticket-editor	convert-source-map	2.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/convert-source-map/package.json	METADATA
+ticket-editor	crelt	1.0.7	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/crelt/package.json	METADATA
+ticket-editor	cross-spawn	7.0.6	MIT	development	other	ticket-editor/package-lock.json; node_modules/cross-spawn/package.json	METADATA
+ticket-editor	css-tree	3.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/css-tree/package.json	METADATA
+ticket-editor	css.escape	1.5.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/css.escape/package.json	METADATA
+ticket-editor	csstype	3.2.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/csstype/package.json	METADATA
+ticket-editor	data-urls	8.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/data-urls/package.json	METADATA
+ticket-editor	data-view-buffer	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/data-view-buffer/package.json	METADATA
+ticket-editor	data-view-byte-length	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/data-view-byte-length/package.json	METADATA
+ticket-editor	data-view-byte-offset	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/data-view-byte-offset/package.json	METADATA
+ticket-editor	debug	4.4.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/debug/package.json	METADATA
+ticket-editor	decimal.js	10.6.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/decimal.js/package.json	METADATA
+ticket-editor	deep-eql	5.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/deep-eql/package.json	METADATA
+ticket-editor	deep-is	0.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/deep-is/package.json	METADATA
+ticket-editor	define-data-property	1.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/define-data-property/package.json	METADATA
+ticket-editor	define-properties	1.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/define-properties/package.json	METADATA
+ticket-editor	dependency-cruiser	16.10.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/dependency-cruiser/package.json	METADATA
+ticket-editor	semver	7.8.5	ISC	development	other	ticket-editor/package-lock.json; node_modules/dependency-cruiser/node_modules/semver/package.json	METADATA
+ticket-editor	dequal	2.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/dequal/package.json	METADATA
+ticket-editor	dir-glob	3.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/dir-glob/package.json	METADATA
+ticket-editor	doctrine	2.1.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/doctrine/package.json	METADATA
+ticket-editor	dom-accessibility-api	0.5.16	MIT	development	other	ticket-editor/package-lock.json; node_modules/dom-accessibility-api/package.json	METADATA
+ticket-editor	dunder-proto	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/dunder-proto/package.json	METADATA
+ticket-editor	earcut	3.2.4	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/earcut/package.json	METADATA
+ticket-editor	eastasianwidth	0.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/eastasianwidth/package.json	METADATA
+ticket-editor	electron-to-chromium	1.5.463	ISC	development	other	ticket-editor/package-lock.json; node_modules/electron-to-chromium/package.json	METADATA
+ticket-editor	email-addresses	5.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/email-addresses/package.json	METADATA
+ticket-editor	emoji-regex	9.2.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/emoji-regex/package.json	METADATA
+ticket-editor	enhanced-resolve	5.26.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/enhanced-resolve/package.json	METADATA
+ticket-editor	entities	4.5.0	BSD-2-Clause	runtime candidate	other	ticket-editor/package-lock.json; node_modules/entities/package.json	METADATA
+ticket-editor	es-abstract	1.24.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-abstract/package.json	METADATA
+ticket-editor	es-abstract-get	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-abstract-get/package.json	METADATA
+ticket-editor	es-define-property	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-define-property/package.json	METADATA
+ticket-editor	es-errors	1.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-errors/package.json	METADATA
+ticket-editor	es-iterator-helpers	1.4.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-iterator-helpers/package.json	METADATA
+ticket-editor	es-module-lexer	1.7.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-module-lexer/package.json	METADATA
+ticket-editor	es-object-atoms	1.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-object-atoms/package.json	METADATA
+ticket-editor	es-set-tostringtag	2.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-set-tostringtag/package.json	METADATA
+ticket-editor	es-shim-unscopables	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-shim-unscopables/package.json	METADATA
+ticket-editor	es-to-primitive	1.3.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/es-to-primitive/package.json	METADATA
+ticket-editor	esbuild	0.21.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/esbuild/package.json	METADATA
+ticket-editor	escalade	3.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/escalade/package.json	METADATA
+ticket-editor	escape-string-regexp	4.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/escape-string-regexp/package.json	METADATA
+ticket-editor	eslint	9.39.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/eslint/package.json	METADATA
+ticket-editor	eslint-plugin-react	7.37.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/eslint-plugin-react/package.json	METADATA
+ticket-editor	eslint-plugin-react-hooks	5.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/eslint-plugin-react-hooks/package.json	METADATA
+ticket-editor	eslint-scope	8.4.0	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/eslint-scope/package.json	METADATA
+ticket-editor	eslint-visitor-keys	4.2.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/eslint-visitor-keys/package.json	METADATA
+ticket-editor	ajv	6.15.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/eslint/node_modules/ajv/package.json	METADATA
+ticket-editor	ignore	5.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/eslint/node_modules/ignore/package.json	METADATA
+ticket-editor	json-schema-traverse	0.4.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/eslint/node_modules/json-schema-traverse/package.json	METADATA
+ticket-editor	espree	10.4.0	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/espree/package.json	METADATA
+ticket-editor	esquery	1.7.0	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/esquery/package.json	METADATA
+ticket-editor	esrecurse	4.3.0	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/esrecurse/package.json	METADATA
+ticket-editor	estraverse	5.3.0	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/estraverse/package.json	METADATA
+ticket-editor	estree-walker	3.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/estree-walker/package.json	METADATA
+ticket-editor	esutils	2.0.3	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/esutils/package.json	METADATA
+ticket-editor	expect-type	1.4.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/expect-type/package.json	METADATA
+ticket-editor	fast-deep-equal	3.1.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/fast-deep-equal/package.json	METADATA
+ticket-editor	fast-glob	3.3.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/fast-glob/package.json	METADATA
+ticket-editor	glob-parent	5.1.2	ISC	development	other	ticket-editor/package-lock.json; node_modules/fast-glob/node_modules/glob-parent/package.json	METADATA
+ticket-editor	fast-json-stable-stringify	2.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/fast-json-stable-stringify/package.json	METADATA
+ticket-editor	fast-levenshtein	2.0.6	MIT	development	other	ticket-editor/package-lock.json; node_modules/fast-levenshtein/package.json	METADATA
+ticket-editor	fast-uri	3.1.9	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/fast-uri/package.json	METADATA
+ticket-editor	fastq	1.20.3	ISC	development	other	ticket-editor/package-lock.json; node_modules/fastq/package.json	METADATA
+ticket-editor	fdir	6.5.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/fdir/package.json	METADATA
+ticket-editor	fflate	0.8.2	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/fflate/package.json	METADATA
+ticket-editor	file-entry-cache	8.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/file-entry-cache/package.json	METADATA
+ticket-editor	filename-reserved-regex	2.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/filename-reserved-regex/package.json	METADATA
+ticket-editor	filenamify	4.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/filenamify/package.json	METADATA
+ticket-editor	fill-range	7.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/fill-range/package.json	METADATA
+ticket-editor	find-cache-dir	3.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/find-cache-dir/package.json	METADATA
+ticket-editor	make-dir	3.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/find-cache-dir/node_modules/make-dir/package.json	METADATA
+ticket-editor	find-up	5.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/find-up/package.json	METADATA
+ticket-editor	flat-cache	4.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/flat-cache/package.json	METADATA
+ticket-editor	flatted	3.4.4	ISC	development	other	ticket-editor/package-lock.json; node_modules/flatted/package.json	METADATA
+ticket-editor	for-each	0.3.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/for-each/package.json	METADATA
+ticket-editor	foreground-child	3.3.1	ISC	development	other	ticket-editor/package-lock.json; node_modules/foreground-child/package.json	METADATA
+ticket-editor	fs-extra	11.4.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/fs-extra/package.json	METADATA
+ticket-editor	fsevents	2.3.3	MIT	development	other	ticket-editor/package-lock.json	METADATA
+ticket-editor	function-bind	1.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/function-bind/package.json	METADATA
+ticket-editor	function.prototype.name	1.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/function.prototype.name/package.json	METADATA
+ticket-editor	functions-have-names	1.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/functions-have-names/package.json	METADATA
+ticket-editor	generator-function	2.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/generator-function/package.json	METADATA
+ticket-editor	gensync	1.0.0-beta.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/gensync/package.json	METADATA
+ticket-editor	get-intrinsic	1.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/get-intrinsic/package.json	METADATA
+ticket-editor	get-proto	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/get-proto/package.json	METADATA
+ticket-editor	get-symbol-description	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/get-symbol-description/package.json	METADATA
+ticket-editor	gh-pages	6.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/gh-pages/package.json	METADATA
+ticket-editor	gl-matrix	3.4.4	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/gl-matrix/package.json	METADATA
+ticket-editor	glob	10.5.0	ISC	development	other	ticket-editor/package-lock.json; node_modules/glob/package.json	METADATA
+ticket-editor	glob-parent	6.0.2	ISC	development	other	ticket-editor/package-lock.json; node_modules/glob-parent/package.json	METADATA
+ticket-editor	brace-expansion	2.1.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/glob/node_modules/brace-expansion/package.json	METADATA
+ticket-editor	minimatch	9.0.9	ISC	development	other	ticket-editor/package-lock.json; node_modules/glob/node_modules/minimatch/package.json	METADATA
+ticket-editor	global-directory	4.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/global-directory/package.json	METADATA
+ticket-editor	globals	15.15.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/globals/package.json	METADATA
+ticket-editor	globalthis	1.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/globalthis/package.json	METADATA
+ticket-editor	globby	11.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/globby/package.json	METADATA
+ticket-editor	ignore	5.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/globby/node_modules/ignore/package.json	METADATA
+ticket-editor	gopd	1.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/gopd/package.json	METADATA
+ticket-editor	graceful-fs	4.2.11	ISC	development	other	ticket-editor/package-lock.json; node_modules/graceful-fs/package.json	METADATA
+ticket-editor	has-bigints	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/has-bigints/package.json	METADATA
+ticket-editor	has-flag	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/has-flag/package.json	METADATA
+ticket-editor	has-property-descriptors	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/has-property-descriptors/package.json	METADATA
+ticket-editor	has-proto	1.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/has-proto/package.json	METADATA
+ticket-editor	has-symbols	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/has-symbols/package.json	METADATA
+ticket-editor	has-tostringtag	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/has-tostringtag/package.json	METADATA
+ticket-editor	hasown	2.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/hasown/package.json	METADATA
+ticket-editor	html-encoding-sniffer	7.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/html-encoding-sniffer/package.json	METADATA
+ticket-editor	html-escaper	2.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/html-escaper/package.json	METADATA
+ticket-editor	ignore	7.0.13	MIT	development	other	ticket-editor/package-lock.json; node_modules/ignore/package.json	METADATA
+ticket-editor	immer	10.2.0	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/immer/package.json	METADATA
+ticket-editor	import-fresh	3.3.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/import-fresh/package.json	METADATA
+ticket-editor	imurmurhash	0.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/imurmurhash/package.json	METADATA
+ticket-editor	indent-string	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/indent-string/package.json	METADATA
+ticket-editor	ini	4.1.1	ISC	development	other	ticket-editor/package-lock.json; node_modules/ini/package.json	METADATA
+ticket-editor	internal-slot	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/internal-slot/package.json	METADATA
+ticket-editor	interpret	3.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/interpret/package.json	METADATA
+ticket-editor	is-array-buffer	3.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-array-buffer/package.json	METADATA
+ticket-editor	is-async-function	2.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-async-function/package.json	METADATA
+ticket-editor	is-bigint	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-bigint/package.json	METADATA
+ticket-editor	is-boolean-object	1.2.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-boolean-object/package.json	METADATA
+ticket-editor	is-callable	1.2.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-callable/package.json	METADATA
+ticket-editor	is-core-module	2.17.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-core-module/package.json	METADATA
+ticket-editor	is-data-view	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-data-view/package.json	METADATA
+ticket-editor	is-date-object	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-date-object/package.json	METADATA
+ticket-editor	is-document.all	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-document.all/package.json	METADATA
+ticket-editor	is-extglob	2.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-extglob/package.json	METADATA
+ticket-editor	is-finalizationregistry	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-finalizationregistry/package.json	METADATA
+ticket-editor	is-fullwidth-code-point	3.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-fullwidth-code-point/package.json	METADATA
+ticket-editor	is-generator-function	1.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-generator-function/package.json	METADATA
+ticket-editor	is-glob	4.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-glob/package.json	METADATA
+ticket-editor	is-installed-globally	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-installed-globally/package.json	METADATA
+ticket-editor	is-map	2.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-map/package.json	METADATA
+ticket-editor	is-negative-zero	2.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-negative-zero/package.json	METADATA
+ticket-editor	is-number	7.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-number/package.json	METADATA
+ticket-editor	is-number-object	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-number-object/package.json	METADATA
+ticket-editor	is-path-inside	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-path-inside/package.json	METADATA
+ticket-editor	is-potential-custom-element-name	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-potential-custom-element-name/package.json	METADATA
+ticket-editor	is-regex	1.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-regex/package.json	METADATA
+ticket-editor	is-set	2.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-set/package.json	METADATA
+ticket-editor	is-shared-array-buffer	1.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-shared-array-buffer/package.json	METADATA
+ticket-editor	is-string	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-string/package.json	METADATA
+ticket-editor	is-symbol	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-symbol/package.json	METADATA
+ticket-editor	is-typed-array	1.1.15	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-typed-array/package.json	METADATA
+ticket-editor	is-weakmap	2.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-weakmap/package.json	METADATA
+ticket-editor	is-weakref	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-weakref/package.json	METADATA
+ticket-editor	is-weakset	2.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/is-weakset/package.json	METADATA
+ticket-editor	isarray	2.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/isarray/package.json	METADATA
+ticket-editor	isexe	2.0.0	ISC	development	other	ticket-editor/package-lock.json; node_modules/isexe/package.json	METADATA
+ticket-editor	istanbul-lib-coverage	3.2.2	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/istanbul-lib-coverage/package.json	METADATA
+ticket-editor	istanbul-lib-report	3.0.1	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/istanbul-lib-report/package.json	METADATA
+ticket-editor	istanbul-lib-source-maps	5.0.6	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/istanbul-lib-source-maps/package.json	METADATA
+ticket-editor	istanbul-reports	3.2.0	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/istanbul-reports/package.json	METADATA
+ticket-editor	iterator.prototype	1.1.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/iterator.prototype/package.json	METADATA
+ticket-editor	its-fine	1.2.5	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/its-fine/package.json	METADATA
+ticket-editor	jackspeak	3.4.3	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/jackspeak/package.json	METADATA
+ticket-editor	jiti	2.7.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/jiti/package.json	METADATA
+ticket-editor	js-tokens	4.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/js-tokens/package.json	METADATA
+ticket-editor	js-yaml	4.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/js-yaml/package.json	METADATA
+ticket-editor	jsbi	4.3.2	Apache-2.0	runtime candidate	other	ticket-editor/package-lock.json; node_modules/jsbi/package.json	METADATA
+ticket-editor	jsdom	30.1.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/jsdom/package.json	METADATA
+ticket-editor	lru-cache	11.5.3	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/jsdom/node_modules/lru-cache/package.json	METADATA
+ticket-editor	jsesc	3.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/jsesc/package.json	METADATA
+ticket-editor	json-buffer	3.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/json-buffer/package.json	METADATA
+ticket-editor	json-schema-traverse	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/json-schema-traverse/package.json	METADATA
+ticket-editor	json-stable-stringify-without-jsonify	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/json-stable-stringify-without-jsonify/package.json	METADATA
+ticket-editor	json-stringify-pretty-compact	4.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/json-stringify-pretty-compact/package.json	METADATA
+ticket-editor	json5	2.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/json5/package.json	METADATA
+ticket-editor	jsonfile	6.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/jsonfile/package.json	METADATA
+ticket-editor	jsx-ast-utils	3.3.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/jsx-ast-utils/package.json	METADATA
+ticket-editor	kdbush	4.1.0	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/kdbush/package.json	METADATA
+ticket-editor	keyv	4.5.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/keyv/package.json	METADATA
+ticket-editor	kleur	3.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/kleur/package.json	METADATA
+ticket-editor	konva	9.3.22	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/konva/package.json	METADATA
+ticket-editor	leaflet	1.9.4	BSD-2-Clause	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/leaflet/package.json	METADATA
+ticket-editor	levn	0.4.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/levn/package.json	METADATA
+ticket-editor	lilconfig	3.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/lilconfig/package.json	METADATA
+ticket-editor	linkify-it	5.0.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/linkify-it/package.json	METADATA
+ticket-editor	linkifyjs	4.3.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/linkifyjs/package.json	METADATA
+ticket-editor	locate-path	6.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/locate-path/package.json	METADATA
+ticket-editor	lodash.merge	4.6.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/lodash.merge/package.json	METADATA
+ticket-editor	loose-envify	1.4.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/loose-envify/package.json	METADATA
+ticket-editor	loupe	3.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/loupe/package.json	METADATA
+ticket-editor	lru-cache	5.1.1	ISC	development	other	ticket-editor/package-lock.json; node_modules/lru-cache/package.json	METADATA
+ticket-editor	lz-string	1.5.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/lz-string/package.json	METADATA
+ticket-editor	magic-string	0.30.21	MIT	development	other	ticket-editor/package-lock.json; node_modules/magic-string/package.json	METADATA
+ticket-editor	magicast	0.3.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/magicast/package.json	METADATA
+ticket-editor	make-dir	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/make-dir/package.json	METADATA
+ticket-editor	semver	7.8.5	ISC	development	other	ticket-editor/package-lock.json; node_modules/make-dir/node_modules/semver/package.json	METADATA
+ticket-editor	maplibre-gl	6.18.0	BSD-3-Clause	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/maplibre-gl/package.json	METADATA
+ticket-editor	markdown-it	14.3.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/markdown-it/package.json	METADATA
+ticket-editor	math-intrinsics	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/math-intrinsics/package.json	METADATA
+ticket-editor	mdn-data	2.27.1	CC0-1.0	development	other	ticket-editor/package-lock.json; node_modules/mdn-data/package.json	METADATA
+ticket-editor	mdurl	2.1.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/mdurl/package.json	METADATA
+ticket-editor	memoize	10.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/memoize/package.json	METADATA
+ticket-editor	merge2	1.4.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/merge2/package.json	METADATA
+ticket-editor	micromatch	4.0.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/micromatch/package.json	METADATA
+ticket-editor	picomatch	2.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/micromatch/node_modules/picomatch/package.json	METADATA
+ticket-editor	mimic-function	5.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/mimic-function/package.json	METADATA
+ticket-editor	min-indent	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/min-indent/package.json	METADATA
+ticket-editor	minimatch	3.1.5	ISC	development	other	ticket-editor/package-lock.json; node_modules/minimatch/package.json	METADATA
+ticket-editor	minimist	1.2.8	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/minimist/package.json	METADATA
+ticket-editor	minipass	7.1.3	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/minipass/package.json	METADATA
+ticket-editor	ms	2.1.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/ms/package.json	METADATA
+ticket-editor	murmurhash-js	1.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/murmurhash-js/package.json	METADATA
+ticket-editor	nanoid	3.3.20	MIT	development	other	ticket-editor/package-lock.json; node_modules/nanoid/package.json	METADATA
+ticket-editor	nanospinner	1.2.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/nanospinner/package.json	METADATA
+ticket-editor	natural-compare	1.4.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/natural-compare/package.json	METADATA
+ticket-editor	node-exports-info	1.6.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/node-exports-info/package.json	METADATA
+ticket-editor	node-releases	2.0.59	MIT	development	other	ticket-editor/package-lock.json; node_modules/node-releases/package.json	METADATA
+ticket-editor	object-assign	4.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/object-assign/package.json	METADATA
+ticket-editor	object-inspect	1.13.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/object-inspect/package.json	METADATA
+ticket-editor	object-keys	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/object-keys/package.json	METADATA
+ticket-editor	object.assign	4.1.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/object.assign/package.json	METADATA
+ticket-editor	object.entries	1.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/object.entries/package.json	METADATA
+ticket-editor	object.fromentries	2.0.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/object.fromentries/package.json	METADATA
+ticket-editor	object.values	1.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/object.values/package.json	METADATA
+ticket-editor	optionator	0.9.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/optionator/package.json	METADATA
+ticket-editor	orderedmap	2.1.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/orderedmap/package.json	METADATA
+ticket-editor	own-keys	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/own-keys/package.json	METADATA
+ticket-editor	p-limit	3.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/p-limit/package.json	METADATA
+ticket-editor	p-locate	5.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/p-locate/package.json	METADATA
+ticket-editor	p-try	2.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/p-try/package.json	METADATA
+ticket-editor	package-json-from-dist	1.0.1	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/package-json-from-dist/package.json	METADATA
+ticket-editor	parent-module	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/parent-module/package.json	METADATA
+ticket-editor	parse5	8.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/parse5/package.json	METADATA
+ticket-editor	entities	8.1.0	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/parse5/node_modules/entities/package.json	METADATA
+ticket-editor	path-exists	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/path-exists/package.json	METADATA
+ticket-editor	path-key	3.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/path-key/package.json	METADATA
+ticket-editor	path-parse	1.0.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/path-parse/package.json	METADATA
+ticket-editor	path-scurry	1.11.1	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/path-scurry/package.json	METADATA
+ticket-editor	lru-cache	10.4.3	ISC	development	other	ticket-editor/package-lock.json; node_modules/path-scurry/node_modules/lru-cache/package.json	METADATA
+ticket-editor	path-type	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/path-type/package.json	METADATA
+ticket-editor	pathe	1.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/pathe/package.json	METADATA
+ticket-editor	pathval	2.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/pathval/package.json	METADATA
+ticket-editor	pbf	5.1.2	BSD-3-Clause	runtime candidate	other	ticket-editor/package-lock.json; node_modules/pbf/package.json	METADATA
+ticket-editor	picocolors	1.1.1	ISC	development	other	ticket-editor/package-lock.json; node_modules/picocolors/package.json	METADATA
+ticket-editor	picomatch	4.0.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/picomatch/package.json	METADATA
+ticket-editor	pkg-dir	4.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/pkg-dir/package.json	METADATA
+ticket-editor	find-up	4.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/pkg-dir/node_modules/find-up/package.json	METADATA
+ticket-editor	locate-path	5.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/pkg-dir/node_modules/locate-path/package.json	METADATA
+ticket-editor	p-limit	2.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/pkg-dir/node_modules/p-limit/package.json	METADATA
+ticket-editor	p-locate	4.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/pkg-dir/node_modules/p-locate/package.json	METADATA
+ticket-editor	playwright	1.64.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/playwright/package.json	METADATA
+ticket-editor	playwright-core	1.64.1	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/playwright-core/package.json	METADATA
+ticket-editor	polyclip-ts	0.16.8	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/polyclip-ts/package.json	METADATA
+ticket-editor	possible-typed-array-names	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/possible-typed-array-names/package.json	METADATA
+ticket-editor	postcss	8.5.31	MIT	development	other	ticket-editor/package-lock.json; node_modules/postcss/package.json	METADATA
+ticket-editor	potpack	2.1.0	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/potpack/package.json	METADATA
+ticket-editor	prelude-ls	1.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/prelude-ls/package.json	METADATA
+ticket-editor	pretty-format	27.5.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/pretty-format/package.json	METADATA
+ticket-editor	ansi-regex	5.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/pretty-format/node_modules/ansi-regex/package.json	METADATA
+ticket-editor	ansi-styles	5.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/pretty-format/node_modules/ansi-styles/package.json	METADATA
+ticket-editor	react-is	17.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/pretty-format/node_modules/react-is/package.json	METADATA
+ticket-editor	prompts	2.4.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/prompts/package.json	METADATA
+ticket-editor	prop-types	15.8.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/prop-types/package.json	METADATA
+ticket-editor	prosemirror-changeset	2.4.4	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-changeset/package.json	METADATA
+ticket-editor	prosemirror-collab	1.3.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-collab/package.json	METADATA
+ticket-editor	prosemirror-commands	1.7.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-commands/package.json	METADATA
+ticket-editor	prosemirror-dropcursor	1.8.4	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-dropcursor/package.json	METADATA
+ticket-editor	prosemirror-gapcursor	1.4.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-gapcursor/package.json	METADATA
+ticket-editor	prosemirror-history	1.5.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-history/package.json	METADATA
+ticket-editor	prosemirror-inputrules	1.5.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-inputrules/package.json	METADATA
+ticket-editor	prosemirror-keymap	1.2.3	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-keymap/package.json	METADATA
+ticket-editor	prosemirror-markdown	1.13.8	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-markdown/package.json	METADATA
+ticket-editor	prosemirror-menu	1.3.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-menu/package.json	METADATA
+ticket-editor	prosemirror-model	1.25.12	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-model/package.json	METADATA
+ticket-editor	prosemirror-schema-basic	1.2.5	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-schema-basic/package.json	METADATA
+ticket-editor	prosemirror-schema-list	1.5.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-schema-list/package.json	METADATA
+ticket-editor	prosemirror-state	1.4.4	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-state/package.json	METADATA
+ticket-editor	prosemirror-tables	1.8.5	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-tables/package.json	METADATA
+ticket-editor	prosemirror-trailing-node	3.0.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-trailing-node/package.json	METADATA
+ticket-editor	prosemirror-transform	1.12.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-transform/package.json	METADATA
+ticket-editor	prosemirror-view	1.42.6	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/prosemirror-view/package.json	METADATA
+ticket-editor	protocol-buffers-schema	3.6.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/protocol-buffers-schema/package.json	METADATA
+ticket-editor	punycode	2.3.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/punycode/package.json	METADATA
+ticket-editor	punycode.js	2.3.1	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/punycode.js/package.json	METADATA
+ticket-editor	queue-microtask	1.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/queue-microtask/package.json	METADATA
+ticket-editor	quickselect	3.0.0	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/quickselect/package.json	METADATA
+ticket-editor	react	18.3.1	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/react/package.json	METADATA
+ticket-editor	react-dom	18.3.1	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/react-dom/package.json	METADATA
+ticket-editor	react-is	16.13.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/react-is/package.json	METADATA
+ticket-editor	react-konva	18.2.16	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/react-konva/package.json	METADATA
+ticket-editor	react-reconciler	0.29.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/react-reconciler/package.json	METADATA
+ticket-editor	react-refresh	0.17.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/react-refresh/package.json	METADATA
+ticket-editor	react-router	6.30.6	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/react-router/package.json	METADATA
+ticket-editor	react-router-dom	6.30.6	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/react-router-dom/package.json	METADATA
+ticket-editor	readdirp	4.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/readdirp/package.json	METADATA
+ticket-editor	rechoir	0.8.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/rechoir/package.json	METADATA
+ticket-editor	resolve	1.22.13	MIT	development	other	ticket-editor/package-lock.json; node_modules/rechoir/node_modules/resolve/package.json	METADATA
+ticket-editor	redent	3.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/redent/package.json	METADATA
+ticket-editor	reflect.getprototypeof	1.0.10	MIT	development	other	ticket-editor/package-lock.json; node_modules/reflect.getprototypeof/package.json	METADATA
+ticket-editor	regexp-tree	0.1.27	MIT	development	other	ticket-editor/package-lock.json; node_modules/regexp-tree/package.json	METADATA
+ticket-editor	regexp.prototype.flags	1.5.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/regexp.prototype.flags/package.json	METADATA
+ticket-editor	require-from-string	2.0.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/require-from-string/package.json	METADATA
+ticket-editor	resolve	2.0.0-next.7	MIT	development	other	ticket-editor/package-lock.json; node_modules/resolve/package.json	METADATA
+ticket-editor	resolve-from	4.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/resolve-from/package.json	METADATA
+ticket-editor	resolve-protobuf-schema	2.1.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/resolve-protobuf-schema/package.json	METADATA
+ticket-editor	reusify	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/reusify/package.json	METADATA
+ticket-editor	rollup	4.64.12	MIT	development	other	ticket-editor/package-lock.json; node_modules/rollup/package.json	METADATA
+ticket-editor	rope-sequence	1.3.4	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/rope-sequence/package.json	METADATA
+ticket-editor	run-parallel	1.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/run-parallel/package.json	METADATA
+ticket-editor	safe-array-concat	1.1.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/safe-array-concat/package.json	METADATA
+ticket-editor	safe-push-apply	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/safe-push-apply/package.json	METADATA
+ticket-editor	safe-regex	2.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/safe-regex/package.json	METADATA
+ticket-editor	safe-regex-test	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/safe-regex-test/package.json	METADATA
+ticket-editor	saxes	6.0.0	ISC	development	other	ticket-editor/package-lock.json; node_modules/saxes/package.json	METADATA
+ticket-editor	scheduler	0.23.2	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/scheduler/package.json	METADATA
+ticket-editor	semver	6.3.1	ISC	development	other	ticket-editor/package-lock.json; node_modules/semver/package.json	METADATA
+ticket-editor	set-function-length	1.2.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/set-function-length/package.json	METADATA
+ticket-editor	set-function-name	2.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/set-function-name/package.json	METADATA
+ticket-editor	set-proto	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/set-proto/package.json	METADATA
+ticket-editor	shebang-command	2.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/shebang-command/package.json	METADATA
+ticket-editor	shebang-regex	3.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/shebang-regex/package.json	METADATA
+ticket-editor	side-channel	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/side-channel/package.json	METADATA
+ticket-editor	side-channel-list	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/side-channel-list/package.json	METADATA
+ticket-editor	side-channel-map	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/side-channel-map/package.json	METADATA
+ticket-editor	side-channel-weakmap	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/side-channel-weakmap/package.json	METADATA
+ticket-editor	siginfo	2.0.0	ISC	development	other	ticket-editor/package-lock.json; node_modules/siginfo/package.json	METADATA
+ticket-editor	signal-exit	4.1.0	ISC	development	other	ticket-editor/package-lock.json; node_modules/signal-exit/package.json	METADATA
+ticket-editor	sisteransi	1.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/sisteransi/package.json	METADATA
+ticket-editor	size-limit	11.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/size-limit/package.json	METADATA
+ticket-editor	slash	3.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/slash/package.json	METADATA
+ticket-editor	source-map-js	1.2.2	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/source-map-js/package.json	METADATA
+ticket-editor	splaytree-ts	1.0.2	BDS-3-Clause	runtime candidate	other	ticket-editor/package-lock.json; node_modules/splaytree-ts/package.json	METADATA
+ticket-editor	stackback	0.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/stackback/package.json	METADATA
+ticket-editor	std-env	3.10.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/std-env/package.json	METADATA
+ticket-editor	stop-iteration-iterator	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/stop-iteration-iterator/package.json	METADATA
+ticket-editor	string-width	5.1.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/string-width/package.json	METADATA
+ticket-editor	string-width	4.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/string-width-cjs/package.json	METADATA
+ticket-editor	ansi-regex	5.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/string-width-cjs/node_modules/ansi-regex/package.json	METADATA
+ticket-editor	emoji-regex	8.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/string-width-cjs/node_modules/emoji-regex/package.json	METADATA
+ticket-editor	strip-ansi	6.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/string-width-cjs/node_modules/strip-ansi/package.json	METADATA
+ticket-editor	string.prototype.matchall	4.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/string.prototype.matchall/package.json	METADATA
+ticket-editor	string.prototype.repeat	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/string.prototype.repeat/package.json	METADATA
+ticket-editor	string.prototype.trim	1.2.11	MIT	development	other	ticket-editor/package-lock.json; node_modules/string.prototype.trim/package.json	METADATA
+ticket-editor	string.prototype.trimend	1.0.10	MIT	development	other	ticket-editor/package-lock.json; node_modules/string.prototype.trimend/package.json	METADATA
+ticket-editor	string.prototype.trimstart	1.0.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/string.prototype.trimstart/package.json	METADATA
+ticket-editor	strip-ansi	7.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-ansi/package.json	METADATA
+ticket-editor	strip-ansi	6.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-ansi-cjs/package.json	METADATA
+ticket-editor	ansi-regex	5.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-ansi-cjs/node_modules/ansi-regex/package.json	METADATA
+ticket-editor	strip-bom	3.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-bom/package.json	METADATA
+ticket-editor	strip-indent	3.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-indent/package.json	METADATA
+ticket-editor	strip-json-comments	3.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-json-comments/package.json	METADATA
+ticket-editor	strip-outer	1.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-outer/package.json	METADATA
+ticket-editor	escape-string-regexp	1.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/strip-outer/node_modules/escape-string-regexp/package.json	METADATA
+ticket-editor	supports-color	7.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/supports-color/package.json	METADATA
+ticket-editor	supports-preserve-symlinks-flag	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/supports-preserve-symlinks-flag/package.json	METADATA
+ticket-editor	tapable	2.3.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/tapable/package.json	METADATA
+ticket-editor	teamcity-service-messages	0.1.14	MIT	development	other	ticket-editor/package-lock.json; node_modules/teamcity-service-messages/package.json	METADATA
+ticket-editor	test-exclude	7.0.2	ISC	development	other	ticket-editor/package-lock.json; node_modules/test-exclude/package.json	METADATA
+ticket-editor	balanced-match	4.0.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/test-exclude/node_modules/balanced-match/package.json	METADATA
+ticket-editor	brace-expansion	5.0.12	MIT	development	other	ticket-editor/package-lock.json; node_modules/test-exclude/node_modules/brace-expansion/package.json	METADATA
+ticket-editor	minimatch	10.2.6	BlueOak-1.0.0	development	other	ticket-editor/package-lock.json; node_modules/test-exclude/node_modules/minimatch/package.json	METADATA
+ticket-editor	tinybench	2.9.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/tinybench/package.json	METADATA
+ticket-editor	tinyexec	0.3.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/tinyexec/package.json	METADATA
+ticket-editor	tinyglobby	0.2.17	MIT	development	other	ticket-editor/package-lock.json; node_modules/tinyglobby/package.json	METADATA
+ticket-editor	tinypool	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/tinypool/package.json	METADATA
+ticket-editor	tinyqueue	3.0.0	ISC	runtime candidate	other	ticket-editor/package-lock.json; node_modules/tinyqueue/package.json	METADATA
+ticket-editor	tinyrainbow	1.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/tinyrainbow/package.json	METADATA
+ticket-editor	tinyspy	3.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/tinyspy/package.json	METADATA
+ticket-editor	tippy.js	6.3.7	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/tippy.js/package.json	METADATA
+ticket-editor	tldts	7.4.19	MIT	development	other	ticket-editor/package-lock.json; node_modules/tldts/package.json	METADATA
+ticket-editor	tldts-core	7.4.19	MIT	development	other	ticket-editor/package-lock.json; node_modules/tldts-core/package.json	METADATA
+ticket-editor	to-regex-range	5.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/to-regex-range/package.json	METADATA
+ticket-editor	tough-cookie	6.0.2	BSD-3-Clause	development	other	ticket-editor/package-lock.json; node_modules/tough-cookie/package.json	METADATA
+ticket-editor	tr46	7.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/tr46/package.json	METADATA
+ticket-editor	trim-repeated	1.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/trim-repeated/package.json	METADATA
+ticket-editor	escape-string-regexp	1.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/trim-repeated/node_modules/escape-string-regexp/package.json	METADATA
+ticket-editor	ts-api-utils	2.5.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/ts-api-utils/package.json	METADATA
+ticket-editor	tsconfig-paths	4.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/tsconfig-paths/package.json	METADATA
+ticket-editor	tsconfig-paths-webpack-plugin	4.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/tsconfig-paths-webpack-plugin/package.json	METADATA
+ticket-editor	type-check	0.4.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/type-check/package.json	METADATA
+ticket-editor	typed-array-buffer	1.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/typed-array-buffer/package.json	METADATA
+ticket-editor	typed-array-byte-length	1.0.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/typed-array-byte-length/package.json	METADATA
+ticket-editor	typed-array-byte-offset	1.0.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/typed-array-byte-offset/package.json	METADATA
+ticket-editor	typed-array-length	1.0.8	MIT	development	other	ticket-editor/package-lock.json; node_modules/typed-array-length/package.json	METADATA
+ticket-editor	typescript	5.5.4	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/typescript/package.json	METADATA
+ticket-editor	typescript-eslint	8.72.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/typescript-eslint/package.json	METADATA
+ticket-editor	tz-lookup	6.1.25	CC0-1.0	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/tz-lookup/package.json	METADATA
+ticket-editor	uc.micro	2.1.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/uc.micro/package.json	METADATA
+ticket-editor	unbox-primitive	1.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/unbox-primitive/package.json	METADATA
+ticket-editor	undici	8.12.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/undici/package.json	METADATA
+ticket-editor	undici-types	6.21.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/undici-types/package.json	METADATA
+ticket-editor	universalify	2.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/universalify/package.json	METADATA
+ticket-editor	update-browserslist-db	1.3.4	MIT	development	other	ticket-editor/package-lock.json; node_modules/update-browserslist-db/package.json	METADATA
+ticket-editor	uri-js	4.4.1	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/uri-js/package.json	METADATA
+ticket-editor	use-sync-external-store	1.7.0	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/use-sync-external-store/package.json	METADATA
+ticket-editor	vite	5.4.21	MIT	development	other	ticket-editor/package-lock.json; node_modules/vite/package.json	METADATA
+ticket-editor	vite-node	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/vite-node/package.json	METADATA
+ticket-editor	vitest	2.1.9	MIT	development	other	ticket-editor/package-lock.json; node_modules/vitest/package.json	METADATA
+ticket-editor	w3c-keyname	2.2.8	MIT	runtime candidate	other	ticket-editor/package-lock.json; node_modules/w3c-keyname/package.json	METADATA
+ticket-editor	w3c-xmlserializer	6.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/w3c-xmlserializer/package.json	METADATA
+ticket-editor	watskeburt	4.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/watskeburt/package.json	METADATA
+ticket-editor	web-vitals	6.2.3	Apache-2.0	runtime candidate	other	ticket-editor/package-lock.json; node_modules/web-vitals/package.json	METADATA
+ticket-editor	webidl-conversions	8.0.1	BSD-2-Clause	development	other	ticket-editor/package-lock.json; node_modules/webidl-conversions/package.json	METADATA
+ticket-editor	whatwg-mimetype	5.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/whatwg-mimetype/package.json	METADATA
+ticket-editor	whatwg-url	17.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/whatwg-url/package.json	METADATA
+ticket-editor	which	2.0.2	ISC	development	other	ticket-editor/package-lock.json; node_modules/which/package.json	METADATA
+ticket-editor	which-boxed-primitive	1.1.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/which-boxed-primitive/package.json	METADATA
+ticket-editor	which-builtin-type	1.2.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/which-builtin-type/package.json	METADATA
+ticket-editor	which-collection	1.0.2	MIT	development	other	ticket-editor/package-lock.json; node_modules/which-collection/package.json	METADATA
+ticket-editor	which-typed-array	1.1.24	MIT	development	other	ticket-editor/package-lock.json; node_modules/which-typed-array/package.json	METADATA
+ticket-editor	why-is-node-running	2.3.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/why-is-node-running/package.json	METADATA
+ticket-editor	word-wrap	1.2.5	MIT	development	other	ticket-editor/package-lock.json; node_modules/word-wrap/package.json	METADATA
+ticket-editor	wrap-ansi	8.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi/package.json	METADATA
+ticket-editor	wrap-ansi	7.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi-cjs/package.json	METADATA
+ticket-editor	ansi-regex	5.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi-cjs/node_modules/ansi-regex/package.json	METADATA
+ticket-editor	emoji-regex	8.0.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi-cjs/node_modules/emoji-regex/package.json	METADATA
+ticket-editor	string-width	4.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi-cjs/node_modules/string-width/package.json	METADATA
+ticket-editor	strip-ansi	6.0.1	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi-cjs/node_modules/strip-ansi/package.json	METADATA
+ticket-editor	ansi-styles	6.2.3	MIT	development	other	ticket-editor/package-lock.json; node_modules/wrap-ansi/node_modules/ansi-styles/package.json	METADATA
+ticket-editor	xml-name-validator	5.0.0	Apache-2.0	development	other	ticket-editor/package-lock.json; node_modules/xml-name-validator/package.json	METADATA
+ticket-editor	xmlchars	2.2.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/xmlchars/package.json	METADATA
+ticket-editor	yallist	3.1.1	ISC	development	other	ticket-editor/package-lock.json; node_modules/yallist/package.json	METADATA
+ticket-editor	yocto-queue	0.1.0	MIT	development	other	ticket-editor/package-lock.json; node_modules/yocto-queue/package.json	METADATA
+ticket-editor	zod	4.6.7	MIT	runtime candidate	direct runtime	ticket-editor/package-lock.json; node_modules/zod/package.json	METADATA
+private_jorney	@babel/code-frame	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/code-frame/package.json	METADATA
+private_jorney	@babel/compat-data	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/compat-data/package.json	METADATA
+private_jorney	@babel/core	7.29.13	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/core/package.json	METADATA
+private_jorney	@babel/generator	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/generator/package.json	METADATA
+private_jorney	@babel/helper-compilation-targets	7.29.13	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-compilation-targets/package.json	METADATA
+private_jorney	@babel/helper-globals	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-globals/package.json	METADATA
+private_jorney	@babel/helper-module-imports	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-module-imports/package.json	METADATA
+private_jorney	@babel/helper-module-transforms	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-module-transforms/package.json	METADATA
+private_jorney	@babel/helper-plugin-utils	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-plugin-utils/package.json	METADATA
+private_jorney	@babel/helper-string-parser	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-string-parser/package.json	METADATA
+private_jorney	@babel/helper-validator-identifier	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-validator-identifier/package.json	METADATA
+private_jorney	@babel/helper-validator-option	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helper-validator-option/package.json	METADATA
+private_jorney	@babel/helpers	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/helpers/package.json	METADATA
+private_jorney	@babel/parser	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/parser/package.json	METADATA
+private_jorney	@babel/plugin-transform-react-jsx-self	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/plugin-transform-react-jsx-self/package.json	METADATA
+private_jorney	@babel/plugin-transform-react-jsx-source	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/plugin-transform-react-jsx-source/package.json	METADATA
+private_jorney	@babel/template	7.29.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/template/package.json	METADATA
+private_jorney	@babel/traverse	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/traverse/package.json	METADATA
+private_jorney	@babel/types	7.29.14	MIT	development	other	private_jorney/package-lock.json; node_modules/@babel/types/package.json	METADATA
+private_jorney	@capacitor/android	8.6.2	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/@capacitor/android/package.json	METADATA
+private_jorney	@capacitor/cli	8.6.2	MIT	development	other	private_jorney/package-lock.json; node_modules/@capacitor/cli/package.json	METADATA
+private_jorney	semver	7.8.6	ISC	development	other	private_jorney/package-lock.json; node_modules/@capacitor/cli/node_modules/semver/package.json	METADATA
+private_jorney	@capacitor/core	8.6.2	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/@capacitor/core/package.json	METADATA
+private_jorney	@esbuild/aix-ppc64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/android-arm	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/android-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/android-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/darwin-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/darwin-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/freebsd-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/freebsd-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-arm	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-ia32	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-loong64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-mips64el	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-ppc64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-riscv64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-s390x	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/netbsd-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/netbsd-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/openbsd-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/openbsd-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/openharmony-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/sunos-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/win32-arm64	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/win32-ia32	0.28.2	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/win32-x64	0.28.2	MIT	development	other	private_jorney/package-lock.json; node_modules/@esbuild/win32-x64/package.json	METADATA
+private_jorney	@ionic/cli-framework-output	2.2.8	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/cli-framework-output/package.json	METADATA
+private_jorney	@ionic/utils-array	2.1.6	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-array/package.json	METADATA
+private_jorney	@ionic/utils-fs	3.1.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-fs/package.json	METADATA
+private_jorney	fs-extra	9.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-fs/node_modules/fs-extra/package.json	METADATA
+private_jorney	@ionic/utils-object	2.1.6	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-object/package.json	METADATA
+private_jorney	@ionic/utils-process	2.1.12	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-process/package.json	METADATA
+private_jorney	@ionic/utils-stream	3.1.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-stream/package.json	METADATA
+private_jorney	@ionic/utils-subprocess	3.0.1	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-subprocess/package.json	METADATA
+private_jorney	@ionic/utils-terminal	2.3.5	MIT	development	other	private_jorney/package-lock.json; node_modules/@ionic/utils-terminal/package.json	METADATA
+private_jorney	@isaacs/fs-minipass	4.0.1	ISC	development	other	private_jorney/package-lock.json; node_modules/@isaacs/fs-minipass/package.json	METADATA
+private_jorney	@isaacs/nonrecursive-glob-match	1.1.0	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/@isaacs/nonrecursive-glob-match/package.json	METADATA
+private_jorney	@jridgewell/gen-mapping	0.3.13	MIT	development	other	private_jorney/package-lock.json; node_modules/@jridgewell/gen-mapping/package.json	METADATA
+private_jorney	@jridgewell/remapping	2.3.5	MIT	development	other	private_jorney/package-lock.json; node_modules/@jridgewell/remapping/package.json	METADATA
+private_jorney	@jridgewell/resolve-uri	3.1.3	MIT	development	other	private_jorney/package-lock.json; node_modules/@jridgewell/resolve-uri/package.json	METADATA
+private_jorney	@jridgewell/sourcemap-codec	1.6.0	MIT	development	other	private_jorney/package-lock.json; node_modules/@jridgewell/sourcemap-codec/package.json	METADATA
+private_jorney	@jridgewell/trace-mapping	0.3.31	MIT	development	other	private_jorney/package-lock.json; node_modules/@jridgewell/trace-mapping/package.json	METADATA
+private_jorney	@playwright/test	1.65.1	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/@playwright/test/package.json	METADATA
+private_jorney	@rolldown/pluginutils	1.0.0-beta.27	MIT	development	other	private_jorney/package-lock.json; node_modules/@rolldown/pluginutils/package.json	METADATA
+private_jorney	@rollup/rollup-android-arm-eabi	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-android-arm64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-android-x64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-darwin-arm64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-darwin-x64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-freebsd-arm64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-freebsd-x64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-arm-gnueabihf	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-arm-musleabihf	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-arm64-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-arm64-musl	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-loong64-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-loong64-musl	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-ppc64-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-ppc64-musl	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-riscv64-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-riscv64-musl	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-s390x-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-x64-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-linux-x64-musl	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-openbsd-x64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-openharmony-arm64	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-win32-arm64-msvc	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-win32-ia32-msvc	4.68.4	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@rollup/rollup-win32-x64-gnu	4.68.4	MIT	development	other	private_jorney/package-lock.json; node_modules/@rollup/rollup-win32-x64-gnu/package.json	METADATA
+private_jorney	@rollup/rollup-win32-x64-msvc	4.68.4	MIT	development	other	private_jorney/package-lock.json; node_modules/@rollup/rollup-win32-x64-msvc/package.json	METADATA
+private_jorney	@types/babel__core	7.20.5	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/babel__core/package.json	METADATA
+private_jorney	@types/babel__generator	7.27.0	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/babel__generator/package.json	METADATA
+private_jorney	@types/babel__template	7.4.4	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/babel__template/package.json	METADATA
+private_jorney	@types/babel__traverse	7.28.0	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/babel__traverse/package.json	METADATA
+private_jorney	@types/estree	1.0.10	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/estree/package.json	METADATA
+private_jorney	@types/fs-extra	8.1.5	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/fs-extra/package.json	METADATA
+private_jorney	@types/geojson	7946.0.16	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/geojson/package.json	METADATA
+private_jorney	@types/leaflet	1.9.22	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/leaflet/package.json	METADATA
+private_jorney	@types/leaflet.markercluster	1.5.6	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/leaflet.markercluster/package.json	METADATA
+private_jorney	@types/node	26.6.6	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/node/package.json	METADATA
+private_jorney	@types/prop-types	15.7.15	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/@types/prop-types/package.json	METADATA
+private_jorney	@types/react	18.3.31	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/@types/react/package.json	METADATA
+private_jorney	@types/react-dom	18.3.7	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/react-dom/package.json	METADATA
+private_jorney	@types/slice-ansi	4.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/@types/slice-ansi/package.json	METADATA
+private_jorney	@vitejs/plugin-react	4.7.0	MIT	development	other	private_jorney/package-lock.json; node_modules/@vitejs/plugin-react/package.json	METADATA
+private_jorney	@xmldom/xmldom	0.9.12	MIT	development	other	private_jorney/package-lock.json; node_modules/@xmldom/xmldom/package.json	METADATA
+private_jorney	ansi-regex	5.0.1	MIT	development	other	private_jorney/package-lock.json; node_modules/ansi-regex/package.json	METADATA
+private_jorney	ansi-styles	4.3.0	MIT	development	other	private_jorney/package-lock.json; node_modules/ansi-styles/package.json	METADATA
+private_jorney	astral-regex	2.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/astral-regex/package.json	METADATA
+private_jorney	at-least-node	1.0.0	ISC	development	other	private_jorney/package-lock.json; node_modules/at-least-node/package.json	METADATA
+private_jorney	balanced-match	4.0.4	MIT	development	other	private_jorney/package-lock.json; node_modules/balanced-match/package.json	METADATA
+private_jorney	base64-js	1.5.1	MIT	development	other	private_jorney/package-lock.json; node_modules/base64-js/package.json	METADATA
+private_jorney	baseline-browser-mapping	2.11.37	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/baseline-browser-mapping/package.json	METADATA
+private_jorney	big-integer	1.6.52	Unlicense	development	other	private_jorney/package-lock.json; node_modules/big-integer/package.json	METADATA
+private_jorney	boolbase	2.0.0	ISC	development	other	private_jorney/package-lock.json; node_modules/boolbase/package.json	METADATA
+private_jorney	bplist-creator	0.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/bplist-creator/package.json	METADATA
+private_jorney	bplist-parser	0.3.2	MIT	development	other	private_jorney/package-lock.json; node_modules/bplist-parser/package.json	METADATA
+private_jorney	brace-expansion	5.0.13	MIT	development	other	private_jorney/package-lock.json; node_modules/brace-expansion/package.json	METADATA
+private_jorney	browserslist	4.29.5	MIT	development	other	private_jorney/package-lock.json; node_modules/browserslist/package.json	METADATA
+private_jorney	buffer-crc32	0.2.13	MIT	development	other	private_jorney/package-lock.json; node_modules/buffer-crc32/package.json	METADATA
+private_jorney	caniuse-lite	1.0.30001826	CC-BY-4.0	development	other	private_jorney/package-lock.json; node_modules/caniuse-lite/package.json	METADATA
+private_jorney	chownr	3.0.0	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/chownr/package.json	METADATA
+private_jorney	color-convert	2.0.1	MIT	development	other	private_jorney/package-lock.json; node_modules/color-convert/package.json	METADATA
+private_jorney	color-name	1.1.4	MIT	development	other	private_jorney/package-lock.json; node_modules/color-name/package.json	METADATA
+private_jorney	commander	12.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/commander/package.json	METADATA
+private_jorney	convert-source-map	2.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/convert-source-map/package.json	METADATA
+private_jorney	cross-spawn	7.0.6	MIT	development	other	private_jorney/package-lock.json; node_modules/cross-spawn/package.json	METADATA
+private_jorney	css-select	7.0.0	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/css-select/package.json	METADATA
+private_jorney	css-what	8.0.0	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/css-what/package.json	METADATA
+private_jorney	cssomnom	0.1.12	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/cssomnom/package.json	METADATA
+private_jorney	csstype	3.2.3	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/csstype/package.json	METADATA
+private_jorney	debug	4.4.3	MIT	development	other	private_jorney/package-lock.json; node_modules/debug/package.json	METADATA
+private_jorney	define-lazy-prop	2.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/define-lazy-prop/package.json	METADATA
+private_jorney	dom-serializer	3.1.1	MIT	development	other	private_jorney/package-lock.json; node_modules/dom-serializer/package.json	METADATA
+private_jorney	domelementtype	3.0.0	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/domelementtype/package.json	METADATA
+private_jorney	domhandler	6.0.1	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/domhandler/package.json	METADATA
+private_jorney	domutils	4.0.2	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/domutils/package.json	METADATA
+private_jorney	electron-to-chromium	1.5.486	ISC	development	other	private_jorney/package-lock.json; node_modules/electron-to-chromium/package.json	METADATA
+private_jorney	elementtree	0.1.7	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/elementtree/package.json	METADATA
+private_jorney	emoji-regex	8.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/emoji-regex/package.json	METADATA
+private_jorney	entities	8.1.0	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/entities/package.json	METADATA
+private_jorney	env-paths	2.2.1	MIT	development	other	private_jorney/package-lock.json; node_modules/env-paths/package.json	METADATA
+private_jorney	esbuild	0.28.2	MIT	development	other	private_jorney/package-lock.json; node_modules/esbuild/package.json	METADATA
+private_jorney	escalade	3.2.0	MIT	development	other	private_jorney/package-lock.json; node_modules/escalade/package.json	METADATA
+private_jorney	fd-slicer	1.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/fd-slicer/package.json	METADATA
+private_jorney	fs-extra	11.4.1	MIT	development	other	private_jorney/package-lock.json; node_modules/fs-extra/package.json	METADATA
+private_jorney	fsevents	2.3.3	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	gensync	1.0.0-beta.2	MIT	development	other	private_jorney/package-lock.json; node_modules/gensync/package.json	METADATA
+private_jorney	glob	14.0.6	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/glob/package.json	METADATA
+private_jorney	graceful-fs	4.2.12	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/graceful-fs/package.json	METADATA
+private_jorney	html-escaper	3.0.3	MIT	development	other	private_jorney/package-lock.json; node_modules/html-escaper/package.json	METADATA
+private_jorney	htmlparser2	10.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/package.json	METADATA
+private_jorney	dom-serializer	2.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/node_modules/dom-serializer/package.json	METADATA
+private_jorney	entities	4.5.0	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/node_modules/dom-serializer/node_modules/entities/package.json	METADATA
+private_jorney	domelementtype	2.3.0	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/node_modules/domelementtype/package.json	METADATA
+private_jorney	domhandler	5.0.3	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/node_modules/domhandler/package.json	METADATA
+private_jorney	domutils	3.2.2	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/node_modules/domutils/package.json	METADATA
+private_jorney	entities	7.0.1	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/htmlparser2/node_modules/entities/package.json	METADATA
+private_jorney	inherits	2.0.4	ISC	development	other	private_jorney/package-lock.json; node_modules/inherits/package.json	METADATA
+private_jorney	ini	4.1.3	ISC	development	other	private_jorney/package-lock.json; node_modules/ini/package.json	METADATA
+private_jorney	is-docker	2.2.1	MIT	development	other	private_jorney/package-lock.json; node_modules/is-docker/package.json	METADATA
+private_jorney	is-fullwidth-code-point	3.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/is-fullwidth-code-point/package.json	METADATA
+private_jorney	is-wsl	2.2.0	MIT	development	other	private_jorney/package-lock.json; node_modules/is-wsl/package.json	METADATA
+private_jorney	isexe	2.0.0	ISC	development	other	private_jorney/package-lock.json; node_modules/isexe/package.json	METADATA
+private_jorney	js-tokens	4.0.0	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/js-tokens/package.json	METADATA
+private_jorney	jsesc	3.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/jsesc/package.json	METADATA
+private_jorney	json5	2.2.3	MIT	development	other	private_jorney/package-lock.json; node_modules/json5/package.json	METADATA
+private_jorney	jsonfile	6.2.1	MIT	development	other	private_jorney/package-lock.json; node_modules/jsonfile/package.json	METADATA
+private_jorney	kleur	4.1.5	MIT	development	other	private_jorney/package-lock.json; node_modules/kleur/package.json	METADATA
+private_jorney	leaflet	1.9.4	BSD-2-Clause	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/leaflet/package.json	METADATA
+private_jorney	leaflet.markercluster	1.5.3	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/leaflet.markercluster/package.json	METADATA
+private_jorney	linkedom	0.18.15	ISC	development	other	private_jorney/package-lock.json; node_modules/linkedom/package.json	METADATA
+private_jorney	loose-envify	1.4.0	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/loose-envify/package.json	METADATA
+private_jorney	lru-cache	5.1.1	ISC	development	other	private_jorney/package-lock.json; node_modules/lru-cache/package.json	METADATA
+private_jorney	minimatch	11.0.8	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/minimatch/package.json	METADATA
+private_jorney	minipass	7.1.3	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/minipass/package.json	METADATA
+private_jorney	minizlib	3.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/minizlib/package.json	METADATA
+private_jorney	ms	2.1.3	MIT	development	other	private_jorney/package-lock.json; node_modules/ms/package.json	METADATA
+private_jorney	nanoid	3.3.20	MIT	development	other	private_jorney/package-lock.json; node_modules/nanoid/package.json	METADATA
+private_jorney	native-run	2.1.0	MIT	development	other	private_jorney/package-lock.json; node_modules/native-run/package.json	METADATA
+private_jorney	node-releases	2.0.64	MIT	development	other	private_jorney/package-lock.json; node_modules/node-releases/package.json	METADATA
+private_jorney	nth-check	3.0.1	BSD-2-Clause	development	other	private_jorney/package-lock.json; node_modules/nth-check/package.json	METADATA
+private_jorney	open	8.4.2	MIT	development	other	private_jorney/package-lock.json; node_modules/open/package.json	METADATA
+private_jorney	package-json-from-dist	1.0.1	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/package-json-from-dist/package.json	METADATA
+private_jorney	path-key	3.1.1	MIT	development	other	private_jorney/package-lock.json; node_modules/path-key/package.json	METADATA
+private_jorney	path-scurry	3.0.0	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/path-scurry/package.json	METADATA
+private_jorney	lru-cache	11.5.3	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/path-scurry/node_modules/lru-cache/package.json	METADATA
+private_jorney	pend	1.2.0	MIT	development	other	private_jorney/package-lock.json; node_modules/pend/package.json	METADATA
+private_jorney	picocolors	1.1.1	ISC	development	other	private_jorney/package-lock.json; node_modules/picocolors/package.json	METADATA
+private_jorney	playwright	1.65.1	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/playwright/package.json	METADATA
+private_jorney	playwright-core	1.65.1	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/playwright-core/package.json	METADATA
+private_jorney	plist	3.1.1	MIT	development	other	private_jorney/package-lock.json; node_modules/plist/package.json	METADATA
+private_jorney	postcss	8.5.33	MIT	development	other	private_jorney/package-lock.json; node_modules/postcss/package.json	METADATA
+private_jorney	prompts	2.4.2	MIT	development	other	private_jorney/package-lock.json; node_modules/prompts/package.json	METADATA
+private_jorney	kleur	3.0.3	MIT	development	other	private_jorney/package-lock.json; node_modules/prompts/node_modules/kleur/package.json	METADATA
+private_jorney	react	18.3.1	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/react/package.json	METADATA
+private_jorney	react-dom	18.3.1	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/react-dom/package.json	METADATA
+private_jorney	react-refresh	0.17.0	MIT	development	other	private_jorney/package-lock.json; node_modules/react-refresh/package.json	METADATA
+private_jorney	readable-stream	3.6.2	MIT	development	other	private_jorney/package-lock.json; node_modules/readable-stream/package.json	METADATA
+private_jorney	rimraf	6.1.4	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/rimraf/package.json	METADATA
+private_jorney	rollup	4.68.4	MIT	development	other	private_jorney/package-lock.json; node_modules/rollup/package.json	METADATA
+private_jorney	safe-buffer	5.2.1	MIT	development	other	private_jorney/package-lock.json; node_modules/safe-buffer/package.json	METADATA
+private_jorney	sax	1.1.4	ISC	development	other	private_jorney/package-lock.json; node_modules/sax/package.json	METADATA
+private_jorney	scheduler	0.23.2	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/scheduler/package.json	METADATA
+private_jorney	semver	6.3.2	ISC	development	other	private_jorney/package-lock.json; node_modules/semver/package.json	METADATA
+private_jorney	shebang-command	2.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/shebang-command/package.json	METADATA
+private_jorney	shebang-regex	3.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/shebang-regex/package.json	METADATA
+private_jorney	signal-exit	3.0.7	ISC	development	other	private_jorney/package-lock.json; node_modules/signal-exit/package.json	METADATA
+private_jorney	simple-plist	1.3.1	MIT	development	other	private_jorney/package-lock.json; node_modules/simple-plist/package.json	METADATA
+private_jorney	bplist-parser	0.3.1	MIT	development	other	private_jorney/package-lock.json; node_modules/simple-plist/node_modules/bplist-parser/package.json	METADATA
+private_jorney	sisteransi	1.0.5	MIT	development	other	private_jorney/package-lock.json; node_modules/sisteransi/package.json	METADATA
+private_jorney	slice-ansi	4.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/slice-ansi/package.json	METADATA
+private_jorney	source-map-js	1.2.2	BSD-3-Clause	development	other	private_jorney/package-lock.json; node_modules/source-map-js/package.json	METADATA
+private_jorney	split2	4.2.0	ISC	development	other	private_jorney/package-lock.json; node_modules/split2/package.json	METADATA
+private_jorney	stream-buffers	2.2.0	Unlicense	development	other	private_jorney/package-lock.json; node_modules/stream-buffers/package.json	METADATA
+private_jorney	string_decoder	1.3.0	MIT	development	other	private_jorney/package-lock.json; node_modules/string_decoder/package.json	METADATA
+private_jorney	string-width	4.2.3	MIT	development	other	private_jorney/package-lock.json; node_modules/string-width/package.json	METADATA
+private_jorney	strip-ansi	6.0.1	MIT	development	other	private_jorney/package-lock.json; node_modules/strip-ansi/package.json	METADATA
+private_jorney	tar	7.5.23	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/tar/package.json	METADATA
+private_jorney	yallist	5.0.0	BlueOak-1.0.0	development	other	private_jorney/package-lock.json; node_modules/tar/node_modules/yallist/package.json	METADATA
+private_jorney	through2	4.0.2	MIT	development	other	private_jorney/package-lock.json; node_modules/through2/package.json	METADATA
+private_jorney	tree-kill	1.2.2	MIT	development	other	private_jorney/package-lock.json; node_modules/tree-kill/package.json	METADATA
+private_jorney	tslib	2.9.1	0BSD	runtime candidate	other	private_jorney/package-lock.json; node_modules/tslib/package.json	METADATA
+private_jorney	typescript	5.9.3	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/typescript/package.json	METADATA
+private_jorney	uhyphen	0.2.0	ISC	development	other	private_jorney/package-lock.json; node_modules/uhyphen/package.json	METADATA
+private_jorney	undici-types	8.9.0	MIT	development	other	private_jorney/package-lock.json; node_modules/undici-types/package.json	METADATA
+private_jorney	universalify	2.0.1	MIT	development	other	private_jorney/package-lock.json; node_modules/universalify/package.json	METADATA
+private_jorney	untildify	4.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/untildify/package.json	METADATA
+private_jorney	update-browserslist-db	1.3.4	MIT	development	other	private_jorney/package-lock.json; node_modules/update-browserslist-db/package.json	METADATA
+private_jorney	use-sync-external-store	1.7.0	MIT	runtime candidate	other	private_jorney/package-lock.json; node_modules/use-sync-external-store/package.json	METADATA
+private_jorney	util-deprecate	1.0.2	MIT	development	other	private_jorney/package-lock.json; node_modules/util-deprecate/package.json	METADATA
+private_jorney	vite	5.4.21	MIT	development	other	private_jorney/package-lock.json; node_modules/vite/package.json	METADATA
+private_jorney	@esbuild/aix-ppc64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/android-arm	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/android-arm64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/android-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/darwin-arm64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/darwin-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/freebsd-arm64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/freebsd-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-arm	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-arm64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-ia32	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-loong64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-mips64el	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-ppc64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-riscv64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-s390x	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/linux-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/netbsd-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/openbsd-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/sunos-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/win32-arm64	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/win32-ia32	0.21.5	MIT	development	other	private_jorney/package-lock.json	METADATA
+private_jorney	@esbuild/win32-x64	0.21.5	MIT	development	other	private_jorney/package-lock.json; node_modules/vite/node_modules/@esbuild/win32-x64/package.json	METADATA
+private_jorney	esbuild	0.21.5	MIT	development	other	private_jorney/package-lock.json; node_modules/vite/node_modules/esbuild/package.json	METADATA
+private_jorney	which	2.0.2	ISC	development	other	private_jorney/package-lock.json; node_modules/which/package.json	METADATA
+private_jorney	wrap-ansi	7.0.0	MIT	development	other	private_jorney/package-lock.json; node_modules/wrap-ansi/package.json	METADATA
+private_jorney	xcode	4.0.0	Apache-2.0	development	other	private_jorney/package-lock.json; node_modules/xcode/package.json	METADATA
+private_jorney	xml2js	0.6.2	MIT	development	other	private_jorney/package-lock.json; node_modules/xml2js/package.json	METADATA
+private_jorney	xmlbuilder	11.0.1	MIT	development	other	private_jorney/package-lock.json; node_modules/xml2js/node_modules/xmlbuilder/package.json	METADATA
+private_jorney	xmlbuilder	15.1.1	MIT	development	other	private_jorney/package-lock.json; node_modules/xmlbuilder/package.json	METADATA
+private_jorney	yallist	3.1.1	ISC	development	other	private_jorney/package-lock.json; node_modules/yallist/package.json	METADATA
+private_jorney	yauzl	2.10.0	MIT	development	other	private_jorney/package-lock.json; node_modules/yauzl/package.json	METADATA
+private_jorney	zod	3.25.76	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/zod/package.json	METADATA
+private_jorney	zustand	4.5.7	MIT	runtime candidate	direct runtime	private_jorney/package-lock.json; node_modules/zustand/package.json	METADATA
+ticket-infra	@modelcontextprotocol/core	2.4.0	Apache-2.0	runtime candidate	other	ticket-infra/mcp/package-lock.json	METADATA
+ticket-infra	@modelcontextprotocol/server	2.4.0	Apache-2.0	runtime candidate	other	ticket-infra/mcp/package-lock.json	METADATA
+ticket-infra	mcp-internal-hosts	0.2.1	MIT	runtime candidate	other	ticket-infra/mcp/package-lock.json	METADATA
+ticket-infra	mcp-tool-allowlist	0.2.2	MIT	runtime candidate	other	ticket-infra/mcp/package-lock.json	METADATA
+ticket-infra	osm-mcp	0.3.2	MIT	runtime candidate	direct runtime	ticket-infra/mcp/package-lock.json	METADATA
+ticket-infra	zod	4.6.7	MIT	runtime candidate	other	ticket-infra/mcp/package-lock.json	METADATA
