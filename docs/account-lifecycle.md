@@ -15,4 +15,6 @@ Use the common arguments `--target`, `--scope` and `--driver`. Snapshot and dele
 
 Library memberships use internal user IDs. The operator removes the confirmed account key from another owner's membership map and keeps its material and other permissions. Replay inventories the restored database. A reference to a shared or historical BLOB requires individual review before removal.
 
+PostgreSQL proofs also bind to the live database OID, postmaster start and recovery relation files in both schemas. Replacing the database with a logical dump that includes a previously accepted marker still invalidates admission. If the disposable PostgreSQL instance restarts before admission, prepare a fresh isolated restore target and replay again.
+
 The daily timer and service examples are for an already offline disposable target. The workflow retains its previous snapshot guards and permits retirement of a closed ledger scope only after the independently reviewed inventory is empty. Deployment, real-data processing and operation of production backups require a separate release decision.

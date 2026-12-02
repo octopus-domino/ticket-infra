@@ -699,8 +699,8 @@ def restore(args, ledger, scope):
         bound = storage_identity(args.target, scope)
         if profile == 'postgres' and bound != storage:
             raise ValueError('PostgreSQL storage changed after restore')
-        receipt = restore_proof(args.target, snapshot, scope, str(uuid.uuid4()), bound)
-        for db in (document, routing):
+        databases = (document, routing)
+        for db in databases:
             db.change('''
                 CREATE TABLE IF NOT EXISTS codoc_lifecycle_recovery (
                     generation VARCHAR(36) NOT NULL, snapshot_id VARCHAR(36) NOT NULL,
@@ -708,6 +708,10 @@ def restore(args, ledger, scope):
                     replay_checkpoint VARCHAR(64)
                 )
             ''')
+            db.commit()
+        receipt = restore_proof(args.target, snapshot, scope, str(uuid.uuid4()), bound,
+                                database_identity(profile, databases))
+        for db in databases:
             # Every restoration receives new evidence, even when the dump has old evidence in it.
             db.change('DELETE FROM codoc_lifecycle_recovery')
             db.change('INSERT INTO codoc_lifecycle_recovery VALUES (?, ?, ?, ?, NULL)',
@@ -724,21 +728,39 @@ def storage_identity(target, scope):
                    (h2_database(physical(target), service) for service in ('document', 'routing'))])
 
 
-def restore_proof(target, snapshot, scope, generation, storage):
+def database_identity(profile, databases):
+    if profile != 'postgres':
+        return None
+    states = []
+    for db in databases:
+        rows = db.query('''
+            SELECT oid, EXTRACT(EPOCH FROM pg_postmaster_start_time()),
+                   pg_relation_filenode('codoc_lifecycle_recovery'::regclass)
+            FROM pg_database WHERE datname=current_database()
+        ''')
+        if len(rows) != 1 or any(value is None for value in rows[0]):
+            raise ValueError('PostgreSQL recovery database or relation identity is unavailable')
+        states.append(rows[0])
+    return digest(states)
+
+
+def restore_proof(target, snapshot, scope, generation, storage, database):
     return {'snapshot': snapshot.name, 'sha256': artifact_sha256(snapshot / 'manifest.json'),
             'target': digest([str(physical(target)), target_config(target, scope)]),
-            'generation': identifier(generation), 'storage': storage}
+            'generation': identifier(generation), 'storage': storage, 'database': database}
 
 
-def restore_identity(target, snapshot, scope):
+def restore_identity(target, snapshot, scope, profile, databases):
     receipt = json.loads(physical(target / 'restore.json').read_text(encoding='utf-8'))
-    if receipt != restore_proof(target, snapshot, scope, receipt['generation'], storage_identity(target, scope)):
+    if receipt != restore_proof(target, snapshot, scope, receipt['generation'], storage_identity(target, scope),
+                                database_identity(profile, databases)):
         raise ValueError('Snapshot does not match the restore target')
     return receipt
 
 
 def recovery_identity(receipt):
-    return receipt['generation'], receipt['snapshot'], receipt['sha256'], receipt['storage']
+    return (receipt['generation'], receipt['snapshot'], receipt['sha256'],
+            digest([receipt['storage'], receipt['database']]))
 
 
 def recovery_checkpoint(db, receipt):
@@ -752,7 +774,7 @@ def check_admission(args, ledger, scope):
     snapshot = physical(args.snapshot_root) / identifier(args.snapshot)
     manifest, _ = verified_snapshot(snapshot, scope)
     with open_target(args.target, scope, args.driver) as (document, routing, _, profile):
-        receipt = restore_identity(args.target, snapshot, scope)
+        receipt = restore_identity(args.target, snapshot, scope, profile, (document, routing))
         checkpoint = ledger.checkpoint()
         if (manifest['profile'] != profile
                 or json.loads(physical(args.target / 'replay.json').read_text(encoding='utf-8')) != (
@@ -818,7 +840,7 @@ def start_restored(args, ledger, scope):
 def guarded_replay(args, ledger, scope, document, routing, directory, profile):
     snapshot = physical(args.snapshot_root) / identifier(args.snapshot)
     manifest, _ = verified_snapshot(snapshot, scope)
-    receipt = restore_identity(args.target, snapshot, scope)
+    receipt = restore_identity(args.target, snapshot, scope, profile, (document, routing))
     if manifest['profile'] != profile:
         raise ValueError('Snapshot and target profiles differ')
     stamp = args.target / 'replay.json'
