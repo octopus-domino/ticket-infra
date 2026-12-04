@@ -1,0 +1,111 @@
+# CoDoc Personal and Educational Use License 1.0 (CoDoc PEUL 1.0)
+
+Copyright © 2026 Trapeznikova Kseniia. All rights not expressly granted under this License are reserved by the respective rightsholder.
+
+### 1. Scope and definitions
+
+“Rightsholder” means Trapeznikova Kseniia, an individual in the Russian Federation. “Software” means the proprietary CoDoc components, their source and object code, and associated documentation expressly made available by the Rightsholder for identified versions under this License. “Licensee” means an individual or legal entity using the Software under this License. “Modification” means a change to the Software that reproduces or adapts its protected elements. Third-party components and materials are excluded from the scope of this License to the extent that they are governed by separate terms. Proprietary Private Journey components are governed by separate licensing terms; this License does not automatically apply to them.
+
+### 2. Grant of rights
+
+Subject to these terms, the Rightsholder grants the Licensee a non-exclusive, royalty-free, non-transferable and non-sublicensable license to view, study, download, reproduce, compile, install, run, self-host and modify the Software solely for permitted personal and educational use. Copies necessary for the Licensee's own permitted use may include necessary backup copies.
+
+This License applies worldwide wherever such use is lawful, for the duration of the applicable exclusive rights in the Software, unless terminated under Section 8. It does not grant access to hosted services, support, external APIs or updates, or guarantee their availability.
+
+### 3. Permitted purposes
+
+Personal use means an individual's own personal, family, household or other non-commercial purposes outside business, professional, employment or organizational operations.
+
+The Rightsholder grants a royalty-free non-exclusive right to use CoDoc in educational, learning, research and administrative activities of educational organizations within the scope of this License.
+
+Educational organizations may self-host and modify the Software and provide access to their students, teachers and staff for the permitted educational purposes. This grant does not authorize distribution of copies or sublicensing outside the express scope.
+
+Permitted educational use includes:
+
+- completing learning assignments;
+- preparing coursework, dissertations and research papers;
+- conducting classes;
+- laboratory and practical work;
+- preparing educational materials;
+- creating educational software prototypes;
+- non-commercial scientific research;
+- automating administrative activities of educational organizations;
+- internal document workflows of educational organizations;
+- generating attestations, diplomas, certificates and other documents related to educational activities;
+- organizing educational events.
+
+Royalty-free use is permitted regardless of the legal form of the educational organization, its sources of funding or whether fees are charged for an educational program.
+
+The Education License does not cover:
+
+- commercial research and development;
+- commercial distribution of CoDoc software components;
+- providing CoDoc as a standalone paid service;
+- developing software products based on CoDoc for commercial exploitation;
+- business activities not directly related to permitted educational use.
+
+If an educational project transitions to commercial exploitation of the Software outside the permitted educational scope, the appropriate commercial license must be obtained beforehand.
+
+The Education License is a specific exception to the general restrictions on commercial use of CoDoc and does not require additional individual permission from the Rightsholder.
+
+Lawful educational use before the transition to commercial exploitation is not a breach. Previously lawfully granted rights remain unaffected.
+
+### 4. Commercial and organizational use
+
+Commercial use means use of the Software, in whole or in part, to conduct, enable, support or develop business, professional, employment, revenue-generating, organizational operational or administrative activities, except for educational use expressly permitted under Section 3 or use authorized by a separate written agreement. It includes internal business automation, cost reduction, production of materials for customers and employers, commercial integrations, commercial self-hosting and providing Software functionality to third parties as part of commercial products or services.
+
+Commercial use outside permitted exceptions is prohibited under this royalty-free License, even if the Software is available without technical restrictions, is used through a personal account or does not generate direct revenue from a particular operation. An organization's non-profit status does not by itself authorize use outside the purposes stated in Section 3.
+
+The Rightsholder may grant non-profit organizations special individual written royalty-free permission specifying purposes, scope, term and other conditions. Non-profit status alone does not grant such permission. Before commercial use outside permitted educational purposes and separate written permissions, the Licensee must obtain a separate commercial license. If a permitted project transitions to commercial exploitation, such authorization must be obtained before further commercial use of the Software.
+
+### 5. Distribution, modifications and notices
+
+This License does not grant a general right to sell, transfer, publicly distribute, sublicense or provide third parties with access to the Software or its Modifications beyond the rights expressly granted. Without separate written permission, public distribution of independently built versions, distribution of copies or Modifications beyond expressly granted rights, incorporation of proprietary Software components into third-party distributed software products, sale, sublicensing and providing an alternative standalone public service based on protected CoDoc components, whether free or paid, are prohibited. Access within expressly permitted educational scenarios and separate written permissions remains permitted. Commercial use outside Section 3 and separate written permissions is prohibited.
+
+Any right to view and fork the Software within the functionality of its source-code hosting platform, to the extent granted by the applicable platform terms, remains unaffected. Such a right does not grant commercial use or independent distribution beyond the rights otherwise granted. Rights under other valid licenses or mandatory provisions of law remain unaffected.
+
+When reproducing or modifying the Software as permitted, retain the applicable copyright notices, this License and mandatory third-party notices. Do not represent modified versions as official releases. Renaming, adapting or transferring protected parts of the Software does not remove applicable restrictions. Independent development that does not use protected elements of the Software is not restricted by this License.
+
+### 6. Third-party components and trademarks
+
+Each third-party component is governed by its own license. This License does not revoke rights granted by third parties or override attribution, distribution or other applicable obligations. A component that the Rightsholder is not entitled to license under these terms is excluded from their scope.
+
+No trademark, logo or other branding rights are granted except as expressly authorized by the Rightsholder or permitted by law.
+
+### 7. User materials
+
+This License applies to the Software, not automatically to all output created with it. The Licensee retains their own rights in documents and materials. Rights in incorporated Software elements, Rightsholder templates and third-party materials are determined by their applicable licenses. Using the Software to create materials for known commercial purposes outside permitted exceptions requires a separate commercial license. This License does not revoke lawfully acquired rights in previously created materials.
+
+### 8. Breach and termination
+
+Use beyond the granted scope is not authorized by this License. Before restricting use for a breach or terminating this License for a material breach, the Rightsholder must give prior notice describing the breach and proposed action. If the breach can be cured, a reasonable period for cure must be allowed, subject to mandatory law. Immediate action is permitted only on a legal ground. Following termination, the Licensee must cease activities relying exclusively on the terminated License. Termination does not affect the Licensee's rights in their materials, rights under other valid licenses, mandatory statutory rights or liability for previous violations. Deletion of user materials is prohibited as a sanction.
+
+### 9. Warranty and liability
+
+The Software is provided “AS IS”, without additional warranties or support obligations, except as required by mandatory law or a separate agreement. To the extent permitted by applicable law, the Rightsholder is not liable for losses arising from use of or inability to use the Software. Nothing in this License excludes liability, mandatory warranties or rights that cannot lawfully be restricted.
+
+### 10. Preservation of existing rights
+
+This License applies only to versions and components lawfully made available under its terms. It does not retroactively revoke previously lawfully granted rights, replace third-party licenses or restrict activities permitted by mandatory law. New versions may be made available under different terms without changing rights previously granted in earlier versions.
+
+### 11. Acceptance, applicable law and contact
+
+By exercising rights granted under this License, the Licensee uses the Software subject to its terms. A Licensee who does not agree may not exercise those rights under this License. Activities authorized independently of this License do not constitute acceptance of it. Acceptance of the CoDoc hosted service Terms is separate and does not by itself accept this License or expand its scope.
+
+The laws of the Russian Federation govern these terms. The choice of law does not deprive the Licensee of protections afforded by mandatory provisions of law applicable regardless of that choice. The parties seek to resolve disputes through negotiation; if unresolved, disputes are submitted to a competent court in accordance with applicable law. These terms do not impose a mandatory pre-litigation procedure except where required by law and do not restrict mandatory consumer rights as to jurisdiction. A separate commercial agreement may provide other terms permitted by law.
+
+If the Russian and English texts differ, the Russian text governs to the extent permitted by applicable law and any separate agreement.
+
+Commercial licenses and special permissions: contact@codoc.site.
+
+Official website: https://www.codoc.site/
+
+The separate royalty-free permission for historical versions, including commercial use, is published alongside this License in HISTORICAL-VERSIONS.md. It applies only to the expressly listed revisions. Lawfully granted prior rights and third-party license terms remain in effect.
+
+Official English name of the rightsholder: Trapeznikova Kseniia.
+
+## Artwork generated with ChatGPT
+
+The CoDoc background collection and template-series.webp were generated with ChatGPT specifically for CoDoc. The collection includes derived thumbnails and its catalogue. As between the user and OpenAI and to the extent allowed by applicable law, OpenAI assigns the rights it holds, if any, in the output to the user. Other users may receive similar outputs. Any copyright and its exclusivity depend on applicable law and the individual material. Third-party rights remain in effect. [OpenAI Terms of Use](https://openai.com/policies/terms-of-use/). Exclusive-rights provisions for software components do not grant exclusive rights in this artwork.
+
+The repository-specific scope, publication boundary and third-party exclusions are set out in PEUL-SCOPE.md. The historical-version permission is set out in HISTORICAL-VERSIONS.md.

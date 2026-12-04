@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="22" role="img" aria-label="Source: Available">
+  <title>Source: Available</title>
+  <clipPath id="corners"><rect width="111" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#corners)"><rect width="50" height="22" fill="#40464e"/><rect x="50" width="61" height="22" fill="#007ec6"/></g>
+  <g fill="#fff" text-anchor="middle" dominant-baseline="central" font-family="Verdana, sans-serif" font-size="11">
+    <text x="25.0" y="11">Source</text><text x="80.5" y="11">Available</text>
+  </g>
+</svg>
